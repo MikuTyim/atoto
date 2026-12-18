@@ -40,6 +40,10 @@ class StatusBarConfig:
     read_hz: float = 10.0
     ocr_interval_sec: float = 10.0
     exp_window_sec: float = 600.0
+    # Hunt acceptance baseline (EXP/h target). Zero disables the verdict.
+    target_exp_h: float = 0.0
+    theoretical_exp_h: float = 0.0
+    session_minutes: float = 15.0
     bars: dict = field(default_factory=dict)
 
     @classmethod
@@ -65,6 +69,9 @@ class StatusBarConfig:
             read_hz=float(payload.get("read_hz", 10) or 10),
             ocr_interval_sec=float(payload.get("ocr_interval_sec", 10) or 10),
             exp_window_sec=float(payload.get("exp_window_sec", 600) or 600),
+            target_exp_h=float(payload.get("target_exp_h", 0) or 0),
+            theoretical_exp_h=float(payload.get("theoretical_exp_h", 0) or 0),
+            session_minutes=float(payload.get("session_minutes", 15) or 15),
             bars=payload.get("bars") or {},
         )
 
@@ -299,6 +306,14 @@ class StatusBarReader:
 
     def stats_dict(self) -> dict:
         payload = self._snapshot.as_dict()
+        exp_h, exp_min = self._exp_rates(time.monotonic())
+        target = float(self.config.target_exp_h or 0.0)
+        session_sec = max(self.config.session_minutes * 60.0, 1e-3)
+        # Session start anchor: oldest EXP sample inside the hunt window.
+        elapsed_window = 0.0
+        if self._exp_history:
+            elapsed_window = time.monotonic() - self._exp_history[0][0]
+        acceptable = bool(target > 0 and exp_h >= target)
         payload.update(
             {
                 "reads": self.reads,
@@ -306,6 +321,19 @@ class StatusBarReader:
                 "mp_max_px": self._mp_max_px,
                 "exp_max_px": self._exp_max_px,
                 "exp_samples": len(self._exp_history),
+                "exp_per_hour": round(exp_h, 1),
+                "exp_per_min": round(exp_min, 2),
+                "acceptance": {
+                    "target_exp_h": target,
+                    "theoretical_exp_h": float(self.config.theoretical_exp_h or 0.0),
+                    "session_minutes": float(self.config.session_minutes or 0.0),
+                    "elapsed_session_sec": round(elapsed_window, 1),
+                    "min_session_sec": round(session_sec, 1),
+                    "min_session_met": elapsed_window >= session_sec,
+                    "exp_h_target_met": acceptable,
+                    "verdict": ("pass" if (acceptable and elapsed_window >= session_sec)
+                                else ("running" if target > 0 else "disabled")),
+                },
                 "ocr": self.ocr.stats_dict() if self.ocr is not None else {"ready": False},
             }
         )

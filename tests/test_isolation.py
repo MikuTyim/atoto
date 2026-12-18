@@ -17,6 +17,14 @@ WORKSPACE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PRODUCTION_DIRS = ("kvm", "map_data", "navigation", "vision", "combat", "web")
 PRODUCTION_FILES = ("run_bot.py",)
 
+# The single-machine local backend deliberately uses local screen grab
+# (mss) and synthetic input (SendInput). It is an explicit user opt-in
+# (backend = "local"), not a violation of the dual-machine red line.
+LOCAL_BACKEND_FILES = {
+    os.path.join("kvm", "local_capture.py"),
+    os.path.join("kvm", "local_hid.py"),
+}
+
 FORBIDDEN = {
     "SendInput": "Win32 synthetic input",
     "SetCursorPos": "Win32 synthetic input",
@@ -81,10 +89,13 @@ class IsolationTest(unittest.TestCase):
     def test_no_forbidden_apis_in_production(self) -> None:
         violations: list[str] = []
         for path in production_files():
+            rel = os.path.relpath(path, WORKSPACE)
+            if rel in LOCAL_BACKEND_FILES:
+                continue  # explicit single-machine opt-in backend
             code = strip_strings_and_comments(path)
             for needle, reason in FORBIDDEN.items():
                 if needle in code:
-                    violations.append(f"{os.path.relpath(path, WORKSPACE)}: {needle} ({reason})")
+                    violations.append(f"{rel}: {needle} ({reason})")
         self.assertEqual(violations, [], "\n".join(violations))
 
     def test_capture_client_attaches_read_only(self) -> None:

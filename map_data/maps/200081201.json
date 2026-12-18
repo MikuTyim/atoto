@@ -1,0 +1,179 @@
+{
+ "schema": "cn-map-library-v2",
+ "mapId": 200081201,
+ "mapName": "通天塔<神秘之室>",
+ "streetName": "神秘岛",
+ "source": {
+  "bundle": "json_573635e18aaf09bb1af0a8f165b71c75.bundle",
+  "containerPath": "Assets/WzAssets/Json/Map/Map/Map2/200081201.wzjson",
+  "format": "MapleStory Classic WZJS v5"
+ },
+ "mapInfo": {
+  "VRBottom": 300,
+  "VRLeft": -400,
+  "VRRight": 400,
+  "VRTop": -300,
+  "bgm": "Bgm06/ComeWithMe",
+  "cloud": 0,
+  "fieldLimit": 0,
+  "forcedReturn": 999999999,
+  "hideMinimap": 0,
+  "mapMark": "None",
+  "mobRate": 1,
+  "returnMap": 200000000,
+  "swim": 0,
+  "town": 0,
+  "version": 10,
+  "mapName": "通天塔<神秘之室>",
+  "streetName": "神秘岛"
+ },
+ "backgroundMusic": "Bgm06/ComeWithMe",
+ "returnMap": 200000000,
+ "forcedReturn": 999999999,
+ "mobRate": 1,
+ "isTown": false,
+ "mapMark": "None",
+ "miniMap": {
+  "centerX": 0,
+  "centerY": 0,
+  "width": 0,
+  "height": 0,
+  "magnification": 0,
+  "canvasFile": "",
+  "canvasWidth": 0,
+  "canvasHeight": 0,
+  "canvasSource": "none"
+ },
+ "vrBounds": [
+  -400,
+  -300,
+  400,
+  300
+ ],
+ "footholds": {
+  "1": {
+   "id": 1,
+   "layerId": 1,
+   "groupId": 0,
+   "x1": -141,
+   "y1": 122,
+   "x2": 143,
+   "y2": 122,
+   "next": 0,
+   "prev": 0
+  },
+  "2": {
+   "id": 2,
+   "layerId": 1,
+   "groupId": 0,
+   "x1": -129,
+   "y1": 98,
+   "x2": 129,
+   "y2": 98,
+   "next": 0,
+   "prev": 0
+  },
+  "3": {
+   "id": 3,
+   "layerId": 1,
+   "groupId": 0,
+   "x1": -10,
+   "y1": 50,
+   "x2": 4,
+   "y2": 52,
+   "next": 4,
+   "prev": 0
+  },
+  "4": {
+   "id": 4,
+   "layerId": 1,
+   "groupId": 0,
+   "x1": 4,
+   "y1": 52,
+   "x2": 29,
+   "y2": 47,
+   "next": 0,
+   "prev": 3
+  },
+  "5": {
+   "id": 5,
+   "layerId": 1,
+   "groupId": 0,
+   "x1": -400,
+   "y1": 153,
+   "x2": 400,
+   "y2": 153,
+   "next": 0,
+   "prev": 0
+  }
+ },
+ "ladderRopes": [],
+ "ladderStyles": [],
+ "portals": [
+  {
+   "index": 0,
+   "portalName": "sp",
+   "toName": "",
+   "type": 0,
+   "toMap": 999999999,
+   "x": 0,
+   "y": 0,
+   "_raw": {
+    "pn": "sp",
+    "pt": 0,
+    "tm": 999999999,
+    "tn": "",
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "index": 1,
+   "portalName": "out00",
+   "toName": "in00",
+   "type": 1,
+   "toMap": 200081200,
+   "x": 5,
+   "y": 42,
+   "_raw": {
+    "pn": "out00",
+    "pt": 1,
+    "tm": 200081200,
+    "tn": "in00",
+    "x": 5,
+    "y": 42
+   }
+  }
+ ],
+ "mobs": [],
+ "npcs": [
+  {
+   "index": 0,
+   "id": 2030012,
+   "x": 201,
+   "y": 150,
+   "footholdId": 5,
+   "walkAreaX1": 151,
+   "walkAreaX2": 251,
+   "hidden": false,
+   "flip": false,
+   "mobTime": 0,
+   "_raw": {
+    "cy": 153,
+    "f": 0,
+    "fh": 5,
+    "id": "2030012",
+    "mobTime": 0,
+    "rx0": 151,
+    "rx1": 251,
+    "type": "n",
+    "x": 201,
+    "y": 150
+   }
+  }
+ ],
+ "otherLife": [],
+ "reactors": [],
+ "geometryReady": true,
+ "standableFootholds": 5
+}

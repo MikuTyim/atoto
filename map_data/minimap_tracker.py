@@ -256,8 +256,17 @@ class MinimapTracker:
         canvas = minimap.canvas
         if canvas is None or cv2 is None:
             return
-        width = int(minimap.width or canvas.shape[1])
-        height = int(minimap.height or canvas.shape[0])
+        # Use the canvas pixel size (miniMap sprite), NOT the world width/height:
+        # WZ exports store world coords in width/height and the actual minimap
+        # sprite size in canvasWidth/canvasHeight. Falling back to the canvas
+        # array shape keeps real exports (e.g. 121x111) matching the viewport.
+        canvas_w = int(getattr(minimap, "canvas_width", 0) or 0)
+        canvas_h = int(getattr(minimap, "canvas_height", 0) or 0)
+        if canvas_w <= 0:
+            canvas_w = int(canvas.shape[1])
+        if canvas_h <= 0:
+            canvas_h = int(canvas.shape[0])
+        width, height = canvas_w, canvas_h
         if width <= 0 or height <= 0:
             return
         disp_w, disp_h = scaled_dims(width, height, self.config.view_scale)

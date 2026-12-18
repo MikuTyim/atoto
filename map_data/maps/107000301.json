@@ -1,0 +1,224 @@
+{
+ "schema": "cn-map-library-v2",
+ "mapId": 107000301,
+ "mapName": "沼泽地带的棚屋",
+ "streetName": "隐藏地图",
+ "source": {
+  "bundle": "json_573635e18aaf09bb1af0a8f165b71c75.bundle",
+  "containerPath": "Assets/WzAssets/Json/Map/Map/Map1/107000301.wzjson",
+  "format": "MapleStory Classic WZJS v5"
+ },
+ "mapInfo": {
+  "VRBottom": 300,
+  "VRLeft": -180,
+  "VRRight": 630,
+  "VRTop": -300,
+  "bgm": "Bgm02/JungleBook",
+  "cloud": 0,
+  "fieldLimit": 4,
+  "forcedReturn": 999999999,
+  "hideMinimap": 0,
+  "mapMark": "KerningCity",
+  "mobRate": 1,
+  "returnMap": 103000000,
+  "swim": 0,
+  "town": 0,
+  "version": 10,
+  "mapName": "沼泽地带的棚屋",
+  "streetName": "隐藏地图"
+ },
+ "backgroundMusic": "Bgm02/JungleBook",
+ "returnMap": 103000000,
+ "forcedReturn": 999999999,
+ "mobRate": 1,
+ "isTown": false,
+ "mapMark": "KerningCity",
+ "miniMap": {
+  "centerX": 0,
+  "centerY": 0,
+  "width": 0,
+  "height": 0,
+  "magnification": 0,
+  "canvasFile": "",
+  "canvasWidth": 0,
+  "canvasHeight": 0,
+  "canvasSource": "none"
+ },
+ "vrBounds": [
+  -180,
+  -300,
+  630,
+  300
+ ],
+ "footholds": {
+  "1": {
+   "id": 1,
+   "layerId": 1,
+   "groupId": 0,
+   "x1": 360,
+   "y1": 155,
+   "x2": 450,
+   "y2": 155,
+   "next": 2,
+   "prev": 8
+  },
+  "2": {
+   "id": 2,
+   "layerId": 1,
+   "groupId": 0,
+   "x1": 450,
+   "y1": 155,
+   "x2": 540,
+   "y2": 155,
+   "next": 9,
+   "prev": 1
+  },
+  "3": {
+   "id": 3,
+   "layerId": 1,
+   "groupId": 0,
+   "x1": -90,
+   "y1": 155,
+   "x2": 0,
+   "y2": 155,
+   "next": 4,
+   "prev": 7
+  },
+  "4": {
+   "id": 4,
+   "layerId": 1,
+   "groupId": 0,
+   "x1": 0,
+   "y1": 155,
+   "x2": 90,
+   "y2": 155,
+   "next": 5,
+   "prev": 3
+  },
+  "5": {
+   "id": 5,
+   "layerId": 1,
+   "groupId": 0,
+   "x1": 90,
+   "y1": 155,
+   "x2": 180,
+   "y2": 155,
+   "next": 6,
+   "prev": 4
+  },
+  "6": {
+   "id": 6,
+   "layerId": 1,
+   "groupId": 0,
+   "x1": 180,
+   "y1": 155,
+   "x2": 270,
+   "y2": 155,
+   "next": 8,
+   "prev": 5
+  },
+  "7": {
+   "id": 7,
+   "layerId": 1,
+   "groupId": 0,
+   "x1": -180,
+   "y1": 155,
+   "x2": -90,
+   "y2": 155,
+   "next": 3,
+   "prev": 0
+  },
+  "8": {
+   "id": 8,
+   "layerId": 1,
+   "groupId": 0,
+   "x1": 270,
+   "y1": 155,
+   "x2": 360,
+   "y2": 155,
+   "next": 1,
+   "prev": 6
+  },
+  "9": {
+   "id": 9,
+   "layerId": 1,
+   "groupId": 0,
+   "x1": 540,
+   "y1": 155,
+   "x2": 630,
+   "y2": 155,
+   "next": 0,
+   "prev": 2
+  }
+ },
+ "ladderRopes": [],
+ "ladderStyles": [],
+ "portals": [
+  {
+   "index": 0,
+   "portalName": "sp",
+   "toName": "",
+   "type": 0,
+   "toMap": 999999999,
+   "x": 0,
+   "y": 0,
+   "_raw": {
+    "pn": "sp",
+    "pt": 0,
+    "tm": 999999999,
+    "tn": "",
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "index": 1,
+   "portalName": "out00",
+   "toName": "in00",
+   "type": 2,
+   "toMap": 107000300,
+   "x": -79,
+   "y": 151,
+   "_raw": {
+    "pn": "out00",
+    "pt": 2,
+    "tm": 107000300,
+    "tn": "in00",
+    "x": -79,
+    "y": 151
+   }
+  }
+ ],
+ "mobs": [],
+ "npcs": [
+  {
+   "index": 0,
+   "id": 1052108,
+   "x": 274,
+   "y": 153,
+   "footholdId": 8,
+   "walkAreaX1": 224,
+   "walkAreaX2": 324,
+   "hidden": true,
+   "flip": false,
+   "mobTime": 0,
+   "_raw": {
+    "cy": 155,
+    "f": 0,
+    "fh": 8,
+    "hide": 1,
+    "id": "1052108",
+    "mobTime": 0,
+    "rx0": 224,
+    "rx1": 324,
+    "type": "n",
+    "x": 274,
+    "y": 153
+   }
+  }
+ ],
+ "otherLife": [],
+ "reactors": [],
+ "geometryReady": true,
+ "standableFootholds": 9
+}

@@ -125,13 +125,13 @@ class RuntimeEngineTest(unittest.TestCase):
         self.assertFalse(self.engine.world.tour)
 
     def test_map_binding(self) -> None:
-        self.assertTrue(self.engine._apply_map("100000000"))
+        self.assertTrue(self.engine._apply_map("101010000"))
         self.assertIsNotNone(self.engine.platform_graph)
         self.assertTrue(self.engine.tracker.ready)
         self.assertGreater(len(self.engine.combat.patrol_ids), 0)
 
     def test_mob_projection_uses_player_anchor(self) -> None:
-        self.engine._apply_map("100000000")
+        self.engine._apply_map("101010000")
         self.engine._frame = np.zeros((720, 1280, 3), np.uint8)
         from vision.yolo_detector import Detection
 

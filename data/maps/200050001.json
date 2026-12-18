@@ -1,0 +1,160 @@
+{
+ "schema": "cn-map-library-v2",
+ "mapId": 200050001,
+ "mapName": "老婆婆之屋",
+ "streetName": "神秘岛",
+ "source": {
+  "bundle": "json_573635e18aaf09bb1af0a8f165b71c75.bundle",
+  "containerPath": "Assets/WzAssets/Json/Map/Map/Map2/200050001.wzjson",
+  "format": "MapleStory Classic WZJS v5"
+ },
+ "mapInfo": {
+  "bgm": "Bgm04/Shinin'Harbor",
+  "cloud": 0,
+  "fieldLimit": 0,
+  "forcedReturn": 999999999,
+  "hideMinimap": 0,
+  "mapMark": "Orbis",
+  "mobRate": 1,
+  "returnMap": 200000000,
+  "town": 1,
+  "version": 10,
+  "mapName": "老婆婆之屋",
+  "streetName": "神秘岛"
+ },
+ "backgroundMusic": "Bgm04/Shinin'Harbor",
+ "returnMap": 200000000,
+ "forcedReturn": 999999999,
+ "mobRate": 1,
+ "isTown": true,
+ "mapMark": "Orbis",
+ "miniMap": {
+  "centerX": 0,
+  "centerY": 0,
+  "width": 0,
+  "height": 0,
+  "magnification": 0,
+  "canvasFile": "",
+  "canvasWidth": 0,
+  "canvasHeight": 0,
+  "canvasSource": "none"
+ },
+ "vrBounds": null,
+ "footholds": {
+  "1": {
+   "id": 1,
+   "layerId": 1,
+   "groupId": 0,
+   "x1": -400,
+   "y1": 189,
+   "x2": 400,
+   "y2": 189,
+   "next": 0,
+   "prev": 0
+  },
+  "2": {
+   "id": 2,
+   "layerId": 2,
+   "groupId": 1,
+   "x1": -14,
+   "y1": 146,
+   "x2": 71,
+   "y2": 146,
+   "next": 0,
+   "prev": 0
+  }
+ },
+ "ladderRopes": [],
+ "ladderStyles": [],
+ "portals": [
+  {
+   "index": 0,
+   "portalName": "sp",
+   "toName": "",
+   "type": 0,
+   "toMap": 999999999,
+   "x": -173,
+   "y": 118,
+   "_raw": {
+    "pn": "sp",
+    "pt": 0,
+    "tm": 999999999,
+    "tn": "",
+    "x": -173,
+    "y": 118
+   }
+  },
+  {
+   "index": 1,
+   "portalName": "out00",
+   "toName": "house00",
+   "type": 2,
+   "toMap": 200050000,
+   "x": -295,
+   "y": 187,
+   "_raw": {
+    "pn": "out00",
+    "pt": 2,
+    "tm": 200050000,
+    "tn": "house00",
+    "x": -295,
+    "y": 187
+   }
+  }
+ ],
+ "mobs": [],
+ "npcs": [
+  {
+   "index": 0,
+   "id": 2032001,
+   "x": 40,
+   "y": 158,
+   "footholdId": 1,
+   "walkAreaX1": -10,
+   "walkAreaX2": 90,
+   "hidden": false,
+   "flip": false,
+   "mobTime": 0,
+   "_raw": {
+    "cy": 189,
+    "f": 0,
+    "fh": 1,
+    "id": "2032001",
+    "mobTime": 0,
+    "rx0": -10,
+    "rx1": 90,
+    "type": "n",
+    "x": 40,
+    "y": 158
+   }
+  },
+  {
+   "index": 1,
+   "id": 2032000,
+   "x": 145,
+   "y": 188,
+   "footholdId": 1,
+   "walkAreaX1": 95,
+   "walkAreaX2": 195,
+   "hidden": false,
+   "flip": false,
+   "mobTime": 0,
+   "_raw": {
+    "cy": 189,
+    "f": 0,
+    "fh": 1,
+    "id": "2032000",
+    "mobTime": 0,
+    "rx0": 95,
+    "rx1": 195,
+    "type": "n",
+    "x": 145,
+    "y": 188
+   }
+  }
+ ],
+ "otherLife": [],
+ "reactors": [],
+ "geometryReady": true,
+ "standableFootholds": 2
+}

@@ -1,0 +1,138 @@
+{
+ "schema": "cn-map-library-v2",
+ "mapId": 105040201,
+ "mapName": "人偶师藏身处入口",
+ "streetName": "迷宫",
+ "source": {
+  "bundle": "json_573635e18aaf09bb1af0a8f165b71c75.bundle",
+  "containerPath": "Assets/WzAssets/Json/Map/Map/Map1/105040201.wzjson",
+  "format": "MapleStory Classic WZJS v5"
+ },
+ "mapInfo": {
+  "VRBottom": 200,
+  "VRLeft": -399,
+  "VRRight": 399,
+  "VRTop": -398,
+  "bgm": "Bgm00/SleepyWood",
+  "cloud": 0,
+  "fieldLimit": 0,
+  "fly": 0,
+  "forcedReturn": 999999999,
+  "hideMinimap": 0,
+  "mapMark": "Dungeon",
+  "mobRate": 1,
+  "noMapCmd": 0,
+  "onFirstUserEnter": "",
+  "onUserEnter": "",
+  "returnMap": 105040200,
+  "swim": 0,
+  "town": 0,
+  "version": 10,
+  "mapName": "人偶师藏身处入口",
+  "streetName": "迷宫"
+ },
+ "backgroundMusic": "Bgm00/SleepyWood",
+ "returnMap": 105040200,
+ "forcedReturn": 999999999,
+ "mobRate": 1,
+ "isTown": false,
+ "mapMark": "Dungeon",
+ "miniMap": {
+  "centerX": 0,
+  "centerY": 0,
+  "width": 0,
+  "height": 0,
+  "magnification": 0,
+  "canvasFile": "",
+  "canvasWidth": 0,
+  "canvasHeight": 0,
+  "canvasSource": "none"
+ },
+ "vrBounds": [
+  -399,
+  -398,
+  399,
+  200
+ ],
+ "footholds": {
+  "1": {
+   "id": 1,
+   "layerId": 1,
+   "groupId": 0,
+   "x1": -318,
+   "y1": 62,
+   "x2": 317,
+   "y2": 62,
+   "next": 0,
+   "prev": 0
+  }
+ },
+ "ladderRopes": [],
+ "ladderStyles": [],
+ "portals": [
+  {
+   "index": 0,
+   "portalName": "sp",
+   "toName": "",
+   "type": 0,
+   "toMap": 999999999,
+   "x": 0,
+   "y": 0,
+   "_raw": {
+    "horizontalImpact": 0,
+    "pn": "sp",
+    "pt": 0,
+    "tm": 999999999,
+    "tn": "",
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "index": 1,
+   "portalName": "out00",
+   "toName": "in00",
+   "type": 1,
+   "toMap": 105040200,
+   "x": -261,
+   "y": 61,
+   "_raw": {
+    "horizontalImpact": 0,
+    "pn": "out00",
+    "pt": 1,
+    "tm": 105040200,
+    "tn": "in00",
+    "x": -261,
+    "y": 61
+   }
+  },
+  {
+   "index": 2,
+   "portalName": "in00",
+   "toName": "",
+   "type": 7,
+   "toMap": 999999999,
+   "x": 277,
+   "y": 60,
+   "_raw": {
+    "delay": 0,
+    "hideTooltip": 0,
+    "horizontalImpact": 0,
+    "onlyOnce": 0,
+    "pn": "in00",
+    "pt": 7,
+    "script": "enterDollWay",
+    "tm": 999999999,
+    "tn": "",
+    "x": 277,
+    "y": 60
+   }
+  }
+ ],
+ "mobs": [],
+ "npcs": [],
+ "otherLife": [],
+ "reactors": [],
+ "geometryReady": true,
+ "standableFootholds": 1
+}

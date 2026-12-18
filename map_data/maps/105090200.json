@@ -1,0 +1,562 @@
+{
+ "schema": "cn-map-library-v2",
+ "mapId": 105090200,
+ "mapName": "另外的入口",
+ "streetName": "迷宫",
+ "source": {
+  "bundle": "json_573635e18aaf09bb1af0a8f165b71c75.bundle",
+  "containerPath": "Assets/WzAssets/Json/Map/Map/Map1/105090200.wzjson",
+  "format": "MapleStory Classic WZJS v5"
+ },
+ "mapInfo": {
+  "VRBottom": 1290,
+  "VRLeft": -400,
+  "VRRight": 400,
+  "VRTop": -300,
+  "bgm": "Bgm02/EvilEyes",
+  "cloud": 0,
+  "fieldLimit": 0,
+  "forcedReturn": 999999999,
+  "hideMinimap": 0,
+  "mapMark": "Dungeon",
+  "mobRate": 1.2000000476837158,
+  "onUserEnter": "explorationPoint",
+  "returnMap": 105040300,
+  "swim": 0,
+  "town": 0,
+  "version": 10,
+  "mapName": "另外的入口",
+  "streetName": "迷宫"
+ },
+ "backgroundMusic": "Bgm02/EvilEyes",
+ "returnMap": 105040300,
+ "forcedReturn": 999999999,
+ "mobRate": 1.2000000476837158,
+ "isTown": false,
+ "mapMark": "Dungeon",
+ "miniMap": {
+  "centerX": 499,
+  "centerY": 613,
+  "width": 1249,
+  "height": 1961,
+  "magnification": 4,
+  "canvasFile": "105090200.png",
+  "canvasWidth": 78,
+  "canvasHeight": 122,
+  "canvasSource": "asset",
+  "sprite": "miniMap/canvas"
+ },
+ "vrBounds": [
+  -400,
+  -300,
+  400,
+  1290
+ ],
+ "footholds": {
+  "13": {
+   "id": 13,
+   "layerId": 4,
+   "groupId": 0,
+   "x1": -79,
+   "y1": 1025,
+   "x2": -1,
+   "y2": 1044,
+   "next": 14,
+   "prev": 26
+  },
+  "14": {
+   "id": 14,
+   "layerId": 4,
+   "groupId": 0,
+   "x1": -1,
+   "y1": 1044,
+   "x2": 47,
+   "y2": 1045,
+   "next": 15,
+   "prev": 13
+  },
+  "15": {
+   "id": 15,
+   "layerId": 4,
+   "groupId": 0,
+   "x1": 47,
+   "y1": 1045,
+   "x2": 98,
+   "y2": 1062,
+   "next": 16,
+   "prev": 14
+  },
+  "16": {
+   "id": 16,
+   "layerId": 4,
+   "groupId": 0,
+   "x1": 98,
+   "y1": 1062,
+   "x2": 153,
+   "y2": 1062,
+   "next": 17,
+   "prev": 15
+  },
+  "17": {
+   "id": 17,
+   "layerId": 4,
+   "groupId": 0,
+   "x1": 153,
+   "y1": 1062,
+   "x2": 185,
+   "y2": 1053,
+   "next": 18,
+   "prev": 16
+  },
+  "18": {
+   "id": 18,
+   "layerId": 4,
+   "groupId": 0,
+   "x1": 185,
+   "y1": 1053,
+   "x2": 303,
+   "y2": 1046,
+   "next": 19,
+   "prev": 17
+  },
+  "19": {
+   "id": 19,
+   "layerId": 4,
+   "groupId": 0,
+   "x1": 303,
+   "y1": 1046,
+   "x2": 380,
+   "y2": 1031,
+   "next": 20,
+   "prev": 18
+  },
+  "20": {
+   "id": 20,
+   "layerId": 4,
+   "groupId": 0,
+   "x1": 380,
+   "y1": 1031,
+   "x2": 402,
+   "y2": 1031,
+   "next": 0,
+   "prev": 19
+  },
+  "21": {
+   "id": 21,
+   "layerId": 4,
+   "groupId": 0,
+   "x1": 114,
+   "y1": 1037,
+   "x2": 163,
+   "y2": 1015,
+   "next": 0,
+   "prev": 0
+  },
+  "22": {
+   "id": 22,
+   "layerId": 4,
+   "groupId": 0,
+   "x1": -409,
+   "y1": 1024,
+   "x2": -253,
+   "y2": 1022,
+   "next": 23,
+   "prev": 0
+  },
+  "23": {
+   "id": 23,
+   "layerId": 4,
+   "groupId": 0,
+   "x1": -253,
+   "y1": 1022,
+   "x2": -237,
+   "y2": 1025,
+   "next": 24,
+   "prev": 22
+  },
+  "24": {
+   "id": 24,
+   "layerId": 4,
+   "groupId": 0,
+   "x1": -237,
+   "y1": 1025,
+   "x2": -201,
+   "y2": 1022,
+   "next": 25,
+   "prev": 23
+  },
+  "25": {
+   "id": 25,
+   "layerId": 4,
+   "groupId": 0,
+   "x1": -201,
+   "y1": 1022,
+   "x2": -137,
+   "y2": 1022,
+   "next": 26,
+   "prev": 24
+  },
+  "26": {
+   "id": 26,
+   "layerId": 4,
+   "groupId": 0,
+   "x1": -137,
+   "y1": 1022,
+   "x2": -79,
+   "y2": 1025,
+   "next": 13,
+   "prev": 25
+  },
+  "1": {
+   "id": 1,
+   "layerId": 4,
+   "groupId": 3,
+   "x1": -11,
+   "y1": 190,
+   "x2": 117,
+   "y2": 196,
+   "next": 2,
+   "prev": 12
+  },
+  "2": {
+   "id": 2,
+   "layerId": 4,
+   "groupId": 3,
+   "x1": 117,
+   "y1": 196,
+   "x2": 209,
+   "y2": 188,
+   "next": 3,
+   "prev": 1
+  },
+  "3": {
+   "id": 3,
+   "layerId": 4,
+   "groupId": 3,
+   "x1": 209,
+   "y1": 188,
+   "x2": 239,
+   "y2": 202,
+   "next": 4,
+   "prev": 2
+  },
+  "4": {
+   "id": 4,
+   "layerId": 4,
+   "groupId": 3,
+   "x1": 239,
+   "y1": 202,
+   "x2": 265,
+   "y2": 201,
+   "next": 5,
+   "prev": 3
+  },
+  "5": {
+   "id": 5,
+   "layerId": 4,
+   "groupId": 3,
+   "x1": 265,
+   "y1": 201,
+   "x2": 299,
+   "y2": 195,
+   "next": 6,
+   "prev": 4
+  },
+  "6": {
+   "id": 6,
+   "layerId": 4,
+   "groupId": 3,
+   "x1": 299,
+   "y1": 195,
+   "x2": 401,
+   "y2": 206,
+   "next": 0,
+   "prev": 5
+  },
+  "7": {
+   "id": 7,
+   "layerId": 4,
+   "groupId": 3,
+   "x1": -408,
+   "y1": 187,
+   "x2": -252,
+   "y2": 185,
+   "next": 8,
+   "prev": 0
+  },
+  "8": {
+   "id": 8,
+   "layerId": 4,
+   "groupId": 3,
+   "x1": -252,
+   "y1": 185,
+   "x2": -236,
+   "y2": 188,
+   "next": 9,
+   "prev": 7
+  },
+  "9": {
+   "id": 9,
+   "layerId": 4,
+   "groupId": 3,
+   "x1": -236,
+   "y1": 188,
+   "x2": -200,
+   "y2": 185,
+   "next": 10,
+   "prev": 8
+  },
+  "10": {
+   "id": 10,
+   "layerId": 4,
+   "groupId": 3,
+   "x1": -200,
+   "y1": 185,
+   "x2": -104,
+   "y2": 185,
+   "next": 11,
+   "prev": 9
+  },
+  "11": {
+   "id": 11,
+   "layerId": 4,
+   "groupId": 3,
+   "x1": -104,
+   "y1": 185,
+   "x2": -55,
+   "y2": 179,
+   "next": 12,
+   "prev": 10
+  },
+  "12": {
+   "id": 12,
+   "layerId": 4,
+   "groupId": 3,
+   "x1": -55,
+   "y1": 179,
+   "x2": -11,
+   "y2": 190,
+   "next": 1,
+   "prev": 11
+  }
+ },
+ "ladderRopes": [
+  {
+   "id": 1,
+   "x": -89,
+   "y1": 185,
+   "y2": 224,
+   "isLadder": false,
+   "page": 5,
+   "uf": 1,
+   "style": "rope_5",
+   "templateId": "rope_5",
+   "_raw": {
+    "l": 0,
+    "page": 5,
+    "uf": 1,
+    "x": -89,
+    "y1": 185,
+    "y2": 224
+   }
+  }
+ ],
+ "ladderStyles": [
+  "rope_5"
+ ],
+ "portals": [
+  {
+   "index": 0,
+   "portalName": "sp",
+   "toName": "",
+   "type": 0,
+   "toMap": 999999999,
+   "x": -287,
+   "y": 71,
+   "_raw": {
+    "pn": "sp",
+    "pt": 0,
+    "tm": 999999999,
+    "tn": "",
+    "x": -287,
+    "y": 71
+   }
+  },
+  {
+   "index": 1,
+   "portalName": "sp",
+   "toName": "",
+   "type": 0,
+   "toMap": 999999999,
+   "x": -233,
+   "y": 69,
+   "_raw": {
+    "pn": "sp",
+    "pt": 0,
+    "tm": 999999999,
+    "tn": "",
+    "x": -233,
+    "y": 69
+   }
+  },
+  {
+   "index": 2,
+   "portalName": "sp",
+   "toName": "",
+   "type": 0,
+   "toMap": 999999999,
+   "x": -188,
+   "y": 70,
+   "_raw": {
+    "pn": "sp",
+    "pt": 0,
+    "tm": 999999999,
+    "tn": "",
+    "x": -188,
+    "y": 70
+   }
+  },
+  {
+   "index": 3,
+   "portalName": "sp",
+   "toName": "",
+   "type": 0,
+   "toMap": 999999999,
+   "x": -145,
+   "y": 69,
+   "_raw": {
+    "pn": "sp",
+    "pt": 0,
+    "tm": 999999999,
+    "tn": "",
+    "x": -145,
+    "y": 69
+   }
+  },
+  {
+   "index": 4,
+   "portalName": "east00",
+   "toName": "west00",
+   "type": 1,
+   "toMap": 105090300,
+   "x": 173,
+   "y": 196,
+   "_raw": {
+    "pn": "east00",
+    "pt": 1,
+    "tm": 105090300,
+    "tn": "west00",
+    "x": 173,
+    "y": 196
+   }
+  },
+  {
+   "index": 5,
+   "portalName": "east01",
+   "toName": "west00",
+   "type": 1,
+   "toMap": 105090400,
+   "x": 146,
+   "y": 983,
+   "_raw": {
+    "pn": "east01",
+    "pt": 1,
+    "tm": 105090400,
+    "tn": "west00",
+    "x": 146,
+    "y": 983
+   }
+  },
+  {
+   "index": 6,
+   "portalName": "west00",
+   "toName": "east00",
+   "type": 2,
+   "toMap": 105090100,
+   "x": -345,
+   "y": 187,
+   "_raw": {
+    "pn": "west00",
+    "pt": 2,
+    "tm": 105090100,
+    "tn": "east00",
+    "x": -345,
+    "y": 187
+   }
+  },
+  {
+   "index": 7,
+   "portalName": "west01",
+   "toName": "east01",
+   "type": 2,
+   "toMap": 105090100,
+   "x": -299,
+   "y": 1022,
+   "_raw": {
+    "pn": "west01",
+    "pt": 2,
+    "tm": 105090100,
+    "tn": "east01",
+    "x": -299,
+    "y": 1022
+   }
+  }
+ ],
+ "mobs": [],
+ "npcs": [
+  {
+   "index": 0,
+   "id": 1061012,
+   "x": -40,
+   "y": 1029,
+   "footholdId": 13,
+   "walkAreaX1": -90,
+   "walkAreaX2": 10,
+   "hidden": false,
+   "flip": false,
+   "mobTime": 0,
+   "_raw": {
+    "cy": 1034,
+    "f": 0,
+    "fh": 13,
+    "hide": 0,
+    "id": "1061012",
+    "mobTime": 0,
+    "rx0": -90,
+    "rx1": 10,
+    "type": "n",
+    "x": -40,
+    "y": 1029
+   }
+  },
+  {
+   "index": 1,
+   "id": 1061013,
+   "x": 322,
+   "y": 188,
+   "footholdId": 6,
+   "walkAreaX1": 272,
+   "walkAreaX2": 372,
+   "hidden": false,
+   "flip": false,
+   "mobTime": 0,
+   "_raw": {
+    "cy": 197,
+    "f": 0,
+    "fh": 6,
+    "hide": 0,
+    "id": "1061013",
+    "mobTime": 0,
+    "rx0": 272,
+    "rx1": 372,
+    "type": "n",
+    "x": 322,
+    "y": 188
+   }
+  }
+ ],
+ "otherLife": [],
+ "reactors": [],
+ "geometryReady": true,
+ "standableFootholds": 26
+}

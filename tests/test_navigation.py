@@ -267,8 +267,8 @@ class MapLoaderIntegrationTest(unittest.TestCase):
     def test_demo_maps_load(self) -> None:
         loader = MapLoader("data/maps")
         ids = loader.available_maps()
-        self.assertIn("100000000", ids)
-        data = loader.load("100000000")
+        self.assertIn("101010000", ids)
+        data = loader.load("101010000")
         self.assertIsNotNone(data)
         assert data is not None
         self.assertGreater(len(data.platforms), 0)

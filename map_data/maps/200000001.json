@@ -1,0 +1,269 @@
+{
+ "schema": "cn-map-library-v2",
+ "mapId": 200000001,
+ "mapName": "天空之城武器店",
+ "streetName": "神秘岛",
+ "source": {
+  "bundle": "json_573635e18aaf09bb1af0a8f165b71c75.bundle",
+  "containerPath": "Assets/WzAssets/Json/Map/Map/Map2/200000001.wzjson",
+  "format": "MapleStory Classic WZJS v5"
+ },
+ "mapInfo": {
+  "VRBottom": 315,
+  "VRLeft": -400,
+  "VRRight": 400,
+  "VRTop": -285,
+  "bgm": "Bgm04/Shinin'Harbor",
+  "cloud": 0,
+  "fieldLimit": 0,
+  "forcedReturn": 999999999,
+  "hideMinimap": 0,
+  "mapMark": "Orbis",
+  "mobRate": 1,
+  "returnMap": 200000000,
+  "swim": 0,
+  "town": 1,
+  "version": 10,
+  "mapName": "天空之城武器店",
+  "streetName": "神秘岛"
+ },
+ "backgroundMusic": "Bgm04/Shinin'Harbor",
+ "returnMap": 200000000,
+ "forcedReturn": 999999999,
+ "mobRate": 1,
+ "isTown": true,
+ "mapMark": "Orbis",
+ "miniMap": {
+  "centerX": 0,
+  "centerY": 0,
+  "width": 0,
+  "height": 0,
+  "magnification": 0,
+  "canvasFile": "",
+  "canvasWidth": 0,
+  "canvasHeight": 0,
+  "canvasSource": "none"
+ },
+ "vrBounds": [
+  -400,
+  -285,
+  400,
+  315
+ ],
+ "footholds": {
+  "1": {
+   "id": 1,
+   "layerId": 0,
+   "groupId": 0,
+   "x1": -343,
+   "y1": -298,
+   "x2": -343,
+   "y2": -62,
+   "next": 2,
+   "prev": 0
+  },
+  "2": {
+   "id": 2,
+   "layerId": 0,
+   "groupId": 0,
+   "x1": -343,
+   "y1": -62,
+   "x2": 342,
+   "y2": -62,
+   "next": 3,
+   "prev": 1
+  },
+  "3": {
+   "id": 3,
+   "layerId": 0,
+   "groupId": 0,
+   "x1": 342,
+   "y1": -62,
+   "x2": 342,
+   "y2": -299,
+   "next": 0,
+   "prev": 2
+  },
+  "4": {
+   "id": 4,
+   "layerId": 0,
+   "groupId": 0,
+   "x1": -247,
+   "y1": -151,
+   "x2": -213,
+   "y2": -152,
+   "next": 5,
+   "prev": 0
+  },
+  "5": {
+   "id": 5,
+   "layerId": 0,
+   "groupId": 0,
+   "x1": -213,
+   "y1": -152,
+   "x2": -94,
+   "y2": -151,
+   "next": 0,
+   "prev": 4
+  },
+  "6": {
+   "id": 6,
+   "layerId": 2,
+   "groupId": 1,
+   "x1": -400,
+   "y1": 201,
+   "x2": -201,
+   "y2": 201,
+   "next": 7,
+   "prev": 0
+  },
+  "7": {
+   "id": 7,
+   "layerId": 2,
+   "groupId": 1,
+   "x1": -201,
+   "y1": 201,
+   "x2": -172,
+   "y2": 187,
+   "next": 8,
+   "prev": 6
+  },
+  "8": {
+   "id": 8,
+   "layerId": 2,
+   "groupId": 1,
+   "x1": -172,
+   "y1": 187,
+   "x2": 400,
+   "y2": 187,
+   "next": 0,
+   "prev": 7
+  },
+  "9": {
+   "id": 9,
+   "layerId": 2,
+   "groupId": 1,
+   "x1": -77,
+   "y1": 131,
+   "x2": 107,
+   "y2": 131,
+   "next": 0,
+   "prev": 0
+  }
+ },
+ "ladderRopes": [
+  {
+   "id": 1,
+   "x": -131,
+   "y1": -60,
+   "y2": 165,
+   "isLadder": true,
+   "page": 2,
+   "uf": 1,
+   "style": "ladder_2",
+   "templateId": "ladder_2",
+   "_raw": {
+    "l": 1,
+    "page": 2,
+    "uf": 1,
+    "x": -131,
+    "y1": -60,
+    "y2": 165
+   }
+  }
+ ],
+ "ladderStyles": [
+  "ladder_2"
+ ],
+ "portals": [
+  {
+   "index": 0,
+   "portalName": "sp",
+   "toName": "",
+   "type": 0,
+   "toMap": 999999999,
+   "x": 0,
+   "y": 0,
+   "_raw": {
+    "pn": "sp",
+    "pt": 0,
+    "tm": 999999999,
+    "tn": "",
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "index": 1,
+   "portalName": "out00",
+   "toName": "in00",
+   "type": 2,
+   "toMap": 200000000,
+   "x": 308,
+   "y": 185,
+   "_raw": {
+    "pn": "out00",
+    "pt": 2,
+    "tm": 200000000,
+    "tn": "in00",
+    "x": 308,
+    "y": 185
+   }
+  }
+ ],
+ "mobs": [],
+ "npcs": [
+  {
+   "index": 0,
+   "id": 2012003,
+   "x": -314,
+   "y": 176,
+   "footholdId": 6,
+   "walkAreaX1": -364,
+   "walkAreaX2": -264,
+   "hidden": false,
+   "flip": true,
+   "mobTime": 0,
+   "_raw": {
+    "cy": 201,
+    "f": 1,
+    "fh": 6,
+    "id": "2012003",
+    "mobTime": 0,
+    "rx0": -364,
+    "rx1": -264,
+    "type": "n",
+    "x": -314,
+    "y": 176
+   }
+  },
+  {
+   "index": 1,
+   "id": 2012004,
+   "x": 256,
+   "y": -71,
+   "footholdId": 2,
+   "walkAreaX1": 206,
+   "walkAreaX2": 306,
+   "hidden": false,
+   "flip": false,
+   "mobTime": 0,
+   "_raw": {
+    "cy": -62,
+    "f": 0,
+    "fh": 2,
+    "id": "2012004",
+    "mobTime": 0,
+    "rx0": 206,
+    "rx1": 306,
+    "type": "n",
+    "x": 256,
+    "y": -71
+   }
+  }
+ ],
+ "otherLife": [],
+ "reactors": [],
+ "geometryReady": true,
+ "standableFootholds": 7
+}

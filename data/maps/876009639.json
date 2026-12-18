@@ -1,0 +1,336 @@
+{
+ "schema": "cn-map-library-v2",
+ "mapId": 876009639,
+ "mapName": "隐秘的研究室",
+ "streetName": "隐藏地图",
+ "source": {
+  "bundle": "json_573635e18aaf09bb1af0a8f165b71c75.bundle",
+  "containerPath": "Assets/WzAssets/Json/Map/Map/Map8/876009639.wzjson",
+  "format": "MapleStory Classic WZJS v5"
+ },
+ "mapInfo": {
+  "VRBottom": 300,
+  "VRLeft": -400,
+  "VRRight": 400,
+  "VRTop": -520,
+  "bgm": "Bgm02/WhenTheMorningComes",
+  "cloud": 0,
+  "fieldLimit": 4096,
+  "forcedReturn": 101020006,
+  "hideMinimap": 1,
+  "mapDesc": "",
+  "mapMark": "Ellinia",
+  "mobRate": 1,
+  "moveLimit": 0,
+  "returnMap": 101020006,
+  "town": 0,
+  "version": 10,
+  "mapName": "隐秘的研究室",
+  "streetName": "隐藏地图"
+ },
+ "backgroundMusic": "Bgm02/WhenTheMorningComes",
+ "returnMap": 101020006,
+ "forcedReturn": 101020006,
+ "mobRate": 1,
+ "isTown": false,
+ "mapMark": "Ellinia",
+ "miniMap": {
+  "centerX": 448,
+  "centerY": 669,
+  "width": 900,
+  "height": 1016,
+  "magnification": 4,
+  "canvasFile": "876009639.png",
+  "canvasWidth": 56,
+  "canvasHeight": 63,
+  "canvasSource": "asset",
+  "sprite": "miniMap/canvas"
+ },
+ "vrBounds": [
+  -400,
+  -520,
+  400,
+  300
+ ],
+ "footholds": {
+  "1": {
+   "id": 1,
+   "layerId": 0,
+   "groupId": 1,
+   "x1": -340,
+   "y1": -510,
+   "x2": -340,
+   "y2": -259,
+   "next": 2,
+   "prev": 0
+  },
+  "2": {
+   "id": 2,
+   "layerId": 0,
+   "groupId": 1,
+   "x1": -340,
+   "y1": -259,
+   "x2": -297,
+   "y2": -264,
+   "next": 3,
+   "prev": 1
+  },
+  "3": {
+   "id": 3,
+   "layerId": 0,
+   "groupId": 1,
+   "x1": -297,
+   "y1": -264,
+   "x2": -254,
+   "y2": -256,
+   "next": 4,
+   "prev": 2
+  },
+  "4": {
+   "id": 4,
+   "layerId": 0,
+   "groupId": 1,
+   "x1": -254,
+   "y1": -256,
+   "x2": -161,
+   "y2": -249,
+   "next": 5,
+   "prev": 3
+  },
+  "5": {
+   "id": 5,
+   "layerId": 0,
+   "groupId": 1,
+   "x1": -161,
+   "y1": -249,
+   "x2": -66,
+   "y2": -245,
+   "next": 6,
+   "prev": 4
+  },
+  "6": {
+   "id": 6,
+   "layerId": 0,
+   "groupId": 1,
+   "x1": -66,
+   "y1": -245,
+   "x2": 23,
+   "y2": -244,
+   "next": 7,
+   "prev": 5
+  },
+  "7": {
+   "id": 7,
+   "layerId": 0,
+   "groupId": 1,
+   "x1": 23,
+   "y1": -244,
+   "x2": 119,
+   "y2": -247,
+   "next": 8,
+   "prev": 6
+  },
+  "8": {
+   "id": 8,
+   "layerId": 0,
+   "groupId": 1,
+   "x1": 119,
+   "y1": -247,
+   "x2": 232,
+   "y2": -253,
+   "next": 9,
+   "prev": 7
+  },
+  "9": {
+   "id": 9,
+   "layerId": 0,
+   "groupId": 1,
+   "x1": 232,
+   "y1": -253,
+   "x2": 289,
+   "y2": -260,
+   "next": 10,
+   "prev": 8
+  },
+  "10": {
+   "id": 10,
+   "layerId": 0,
+   "groupId": 1,
+   "x1": 289,
+   "y1": -260,
+   "x2": 340,
+   "y2": -257,
+   "next": 11,
+   "prev": 9
+  },
+  "11": {
+   "id": 11,
+   "layerId": 0,
+   "groupId": 1,
+   "x1": 340,
+   "y1": -257,
+   "x2": 340,
+   "y2": -518,
+   "next": 0,
+   "prev": 10
+  },
+  "12": {
+   "id": 12,
+   "layerId": 0,
+   "groupId": 1,
+   "x1": 266,
+   "y1": -300,
+   "x2": 304,
+   "y2": -306,
+   "next": 13,
+   "prev": 0
+  },
+  "13": {
+   "id": 13,
+   "layerId": 0,
+   "groupId": 1,
+   "x1": 304,
+   "y1": -306,
+   "x2": 338,
+   "y2": -302,
+   "next": 0,
+   "prev": 12
+  },
+  "14": {
+   "id": 14,
+   "layerId": 2,
+   "groupId": 0,
+   "x1": -340,
+   "y1": -254,
+   "x2": -340,
+   "y2": 184,
+   "next": 15,
+   "prev": 0
+  },
+  "15": {
+   "id": 15,
+   "layerId": 2,
+   "groupId": 0,
+   "x1": -340,
+   "y1": 184,
+   "x2": 339,
+   "y2": 184,
+   "next": 16,
+   "prev": 14
+  },
+  "16": {
+   "id": 16,
+   "layerId": 2,
+   "groupId": 0,
+   "x1": 339,
+   "y1": 184,
+   "x2": 339,
+   "y2": -251,
+   "next": 0,
+   "prev": 15
+  }
+ },
+ "ladderRopes": [],
+ "ladderStyles": [],
+ "portals": [
+  {
+   "index": 0,
+   "portalName": "sp",
+   "toName": "",
+   "type": 0,
+   "toMap": 999999999,
+   "x": 69,
+   "y": 129,
+   "_raw": {
+    "pn": "sp",
+    "pt": 0,
+    "tm": 999999999,
+    "tn": "",
+    "x": 69,
+    "y": 129
+   }
+  },
+  {
+   "index": 1,
+   "portalName": "sp",
+   "toName": "",
+   "type": 0,
+   "toMap": 999999999,
+   "x": 135,
+   "y": 131,
+   "_raw": {
+    "pn": "sp",
+    "pt": 0,
+    "tm": 999999999,
+    "tn": "",
+    "x": 135,
+    "y": 131
+   }
+  },
+  {
+   "index": 7,
+   "portalName": "sp",
+   "toName": "",
+   "type": 0,
+   "toMap": 999999999,
+   "x": 195,
+   "y": 131,
+   "_raw": {
+    "pn": "sp",
+    "pt": 0,
+    "tm": 999999999,
+    "tn": "",
+    "x": 195,
+    "y": 131
+   }
+  },
+  {
+   "index": 8,
+   "portalName": "hidelab_out",
+   "toName": "hidelab_in",
+   "type": 7,
+   "toMap": 999999999,
+   "x": 255,
+   "y": 184,
+   "_raw": {
+    "pn": "hidelab_out",
+    "pt": 7,
+    "script": "exitAdvRing69098",
+    "tm": 999999999,
+    "tn": "hidelab_in",
+    "x": 255,
+    "y": 184
+   }
+  }
+ ],
+ "mobs": [],
+ "npcs": [
+  {
+   "index": 0,
+   "id": 9402757,
+   "x": -182,
+   "y": 184,
+   "footholdId": 15,
+   "walkAreaX1": -232,
+   "walkAreaX2": -132,
+   "hidden": false,
+   "flip": true,
+   "mobTime": null,
+   "_raw": {
+    "cy": 184,
+    "f": 1,
+    "fh": 15,
+    "id": "9402757",
+    "rx0": -232,
+    "rx1": -132,
+    "type": "n",
+    "x": -182,
+    "y": 184
+   }
+  }
+ ],
+ "otherLife": [],
+ "reactors": [],
+ "geometryReady": true,
+ "standableFootholds": 12
+}

@@ -170,6 +170,10 @@ class MiniMapMeta:
     magnification: float = 0.0
     canvas: Optional[Any] = None  # BGR ndarray when a PNG was exported
     canvas_path: str = ""
+    # Actual minimap sprite pixel size (WZ canvasWidth/canvasHeight). Distinct
+    # from width/height which hold WORLD dimensions in real WZ exports.
+    canvas_width: int = 0
+    canvas_height: int = 0
 
     @property
     def scale(self) -> float:
@@ -360,6 +364,12 @@ def _parse_minimap(entry: dict, base_dir: str) -> MiniMapMeta:
                 canvas = image
         elif not os.path.isfile(resolved):
             resolved = ""
+    canvas_w = _i(entry.get("canvasWidth", entry.get("canvas_width")), 0)
+    canvas_h = _i(entry.get("canvasHeight", entry.get("canvas_height")), 0)
+    if canvas_w <= 0 and canvas is not None:
+        canvas_w = int(canvas.shape[1])
+    if canvas_h <= 0 and canvas is not None:
+        canvas_h = int(canvas.shape[0])
     return MiniMapMeta(
         width=_i(entry.get("width"), 0 if canvas is None else int(canvas.shape[1])),
         height=_i(entry.get("height"), 0 if canvas is None else int(canvas.shape[0])),
@@ -368,6 +378,8 @@ def _parse_minimap(entry: dict, base_dir: str) -> MiniMapMeta:
         magnification=_f(entry.get("magnification", entry.get("mag")), 0.0),
         canvas=canvas,
         canvas_path=resolved,
+        canvas_width=canvas_w,
+        canvas_height=canvas_h,
     )
 
 
@@ -434,6 +446,13 @@ class MapLoader:
 
     @staticmethod
     def from_dict(payload: dict, *, default_id: str = "", base_dir: str = "", source: str = "") -> MapData:
+        # Normalize the cn-map-library-v2 WZJS export (footholds dict,
+        # mapName, miniMap.canvasFile) into the internal example schema.
+        if str(payload.get("schema", "")).startswith("cn-map-library") or (
+            "footholds" in payload and "platforms" not in payload
+        ):
+            payload = _normalize_cn_map(payload, base_dir)
+
         platforms = [
             p
             for p in (_parse_platform(entry, index) for index, entry in enumerate(payload.get("platforms") or []))
@@ -470,3 +489,108 @@ class MapLoader:
 
 def platform_ids(platforms: Iterable[Platform]) -> tuple[int, ...]:
     return tuple(p.id for p in platforms)
+
+
+def _normalize_cn_map(payload: dict, base_dir: str) -> dict:
+    """Rewrite a ``cn-map-library-v2`` WZJS export into the internal schema.
+
+    Real exports use a dict-of-footholds, ``mapName``/``streetName``, and a
+    ``miniMap.canvasFile`` filename that lives under ``canvas/``. We map each
+    field to the example schema so the rest of the pipeline is unchanged.
+    """
+    # footholds: dict {str(id): {id, x1, y1, x2, y2}} -> list[platform]
+    platforms: list[dict] = []
+    fh = payload.get("footholds")
+    if isinstance(fh, dict):
+        for raw_id, entry in fh.items():
+            if not isinstance(entry, dict):
+                continue
+            try:
+                pid = _i(entry.get("id"), _i(raw_id, 0))
+                x1, y1 = _f(entry.get("x1")), _f(entry.get("y1"))
+                x2, y2 = _f(entry.get("x2")), _f(entry.get("y2"))
+            except (TypeError, ValueError):
+                continue
+            platforms.append(
+                {
+                    "id": pid,
+                    "x1": x1,
+                    "y1": y1,
+                    "x2": x2,
+                    "y2": y2,
+                    "segments": [[x1, y1, x2, y2]],
+                }
+            )
+    elif isinstance(fh, list):
+        platforms = [e for e in fh if isinstance(e, dict)]
+
+    # ladderRopes: [ {id, x, y1, y2, isLadder} ]
+    ropes: list[dict] = []
+    for entry in payload.get("ladderRopes") or []:
+        if not isinstance(entry, dict):
+            continue
+        kind = "ladder" if entry.get("isLadder") else "rope"
+        ropes.append(
+            {
+                "id": _i(entry.get("id"), 0),
+                "x": _f(entry.get("x")),
+                "y1": _f(entry.get("y1")),
+                "y2": _f(entry.get("y2")),
+                "kind": kind,
+            }
+        )
+
+    # portals: [ {portalName, type, toMap, toName, x, y} ]
+    portals: list[dict] = []
+    for entry in payload.get("portals") or []:
+        if not isinstance(entry, dict):
+            continue
+        to_map = _i(entry.get("toMap", 0))
+        portals.append(
+            {
+                "name": str(entry.get("portalName", "") or ""),
+                "type": _i(entry.get("type"), 0),
+                "x": _f(entry.get("x")),
+                "y": _f(entry.get("y")),
+                "target_map": str(to_map) if to_map not in (0, 999999999) else "",
+                "target_portal": str(entry.get("toName", "") or ""),
+            }
+        )
+
+    # mobs: [ {id, x, y} ]  -> MobSpawn(mob_id=id)
+    mobs: list[dict] = []
+    for entry in payload.get("mobs") or []:
+        if not isinstance(entry, dict):
+            continue
+        mobs.append(
+            {
+                "id": _i(entry.get("id"), 0),
+                "name": str(entry.get("mobName", entry.get("name", "")) or ""),
+                "x": _f(entry.get("x")),
+                "y": _f(entry.get("y")),
+                "count": 1,
+            }
+        )
+
+    # miniMap: canvasFile -> canvas/<file>
+    mm = dict(payload.get("miniMap") or {})
+    canvas_file = str(mm.get("canvasFile", "") or "")
+    if canvas_file:
+        mm["canvas"] = os.path.join("canvas", os.path.basename(canvas_file))
+
+    map_id = payload.get("mapId", payload.get("map_id", ""))
+    normalized = {
+        "map_id": str(map_id) if map_id != "" else "",
+        "name": str(payload.get("mapName", "") or ""),
+        "street": str(payload.get("streetName", "") or ""),
+        "platforms": platforms,
+        "ladderRopes": ropes,
+        "portals": portals,
+        "mobs": mobs,
+        "miniMap": mm,
+        "dimensions": {
+            "width": _i((payload.get("miniMap") or {}).get("width"), 0),
+            "height": _i((payload.get("miniMap") or {}).get("height"), 0),
+        },
+    }
+    return normalized

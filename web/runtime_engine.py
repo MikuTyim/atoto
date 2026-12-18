@@ -172,22 +172,47 @@ class RuntimeEngine:
         self._state_lock = threading.RLock()
 
         # -- transport -----------------------------------------------------
-        self.grabber = KvmFrameGrabber(
-            str(self._cfg("shm.name", "LocalKVM_Frame_v1")),
-            target_fps=float(self._cfg("shm.target_fps", 60) or 60),
-            attach_timeout_sec=float(self._cfg("shm.attach_timeout_sec", 5.0) or 5.0),
-            stall_timeout_sec=float(self._cfg("shm.stall_timeout_sec", 0.75) or 0.75),
-        )
-        hid_cfg = self.config.get("hid", {}) or {}
-        self.hid = HidClient(
-            host=str(hid_cfg.get("host", "127.0.0.1")),
-            port=int(hid_cfg.get("port", 24900)),
-            token=str(hid_cfg.get("token", "") or ""),
-            connect_timeout_sec=float(hid_cfg.get("connect_timeout_sec", 1.5) or 1.5),
-            reconnect_backoff_sec=float(hid_cfg.get("reconnect_backoff_sec", 0.5) or 0.5),
-            max_line_bytes=int(hid_cfg.get("max_line_bytes", 65536) or 65536),
-            human_priority=bool(hid_cfg.get("human_priority", True)),
-        )
+        # backend = "kvm" (default, dual-machine) | "local" (single-machine
+        # mss capture + SendInput). The local backends mirror the same surface.
+        self.backend = str(self._cfg("backend", "kvm") or "kvm").lower()
+        if self.backend == "local":
+            from kvm.local_capture import LocalFrameGrabber
+            from kvm.local_hid import LocalHidClient
+
+            region_raw = self.config.get("local", {}).get("region") or {}
+            region = None
+            if isinstance(region_raw, dict) and region_raw.get("width"):
+                region = (
+                    int(region_raw.get("left", 0)),
+                    int(region_raw.get("top", 0)),
+                    int(region_raw.get("width", 0)),
+                    int(region_raw.get("height", 0)),
+                )
+            self.grabber = LocalFrameGrabber(
+                monitor=int(self._cfg("local.monitor", 1) or 1),
+                region=region,
+                target_fps=float(self._cfg("shm.target_fps", 60) or 60),
+                stall_timeout_sec=float(self._cfg("shm.stall_timeout_sec", 0.75) or 0.75),
+            )
+            hid_cfg = self.config.get("hid", {}) or {}
+            self.hid = LocalHidClient(human_priority=bool(hid_cfg.get("human_priority", True)))
+        else:
+            self.grabber = KvmFrameGrabber(
+                str(self._cfg("shm.name", "LocalKVM_Frame_v1")),
+                target_fps=float(self._cfg("shm.target_fps", 60) or 60),
+                attach_timeout_sec=float(self._cfg("shm.attach_timeout_sec", 5.0) or 5.0),
+                stall_timeout_sec=float(self._cfg("shm.stall_timeout_sec", 0.75) or 0.75),
+            )
+            hid_cfg = self.config.get("hid", {}) or {}
+            self.hid = HidClient(
+                host=str(hid_cfg.get("host", "127.0.0.1")),
+                port=int(hid_cfg.get("port", 24900)),
+                token=str(hid_cfg.get("token", "") or ""),
+                connect_timeout_sec=float(hid_cfg.get("connect_timeout_sec", 1.5) or 1.5),
+                reconnect_backoff_sec=float(hid_cfg.get("reconnect_backoff_sec", 0.5) or 0.5),
+                max_line_bytes=int(hid_cfg.get("max_line_bytes", 65536) or 65536),
+                human_priority=bool(hid_cfg.get("human_priority", True)),
+            )
         self.actions = CharacterActions(
             self.hid,
             hid_cfg.get("keymap") or {},

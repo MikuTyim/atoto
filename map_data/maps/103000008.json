@@ -1,0 +1,189 @@
+{
+ "schema": "cn-map-library-v2",
+ "mapId": 103000008,
+ "mapName": "飞侠的殿堂",
+ "streetName": "废弃都市",
+ "source": {
+  "bundle": "json_573635e18aaf09bb1af0a8f165b71c75.bundle",
+  "containerPath": "Assets/WzAssets/Json/Map/Map/Map1/103000008.wzjson",
+  "format": "MapleStory Classic WZJS v5"
+ },
+ "mapInfo": {
+  "VRBottom": 300,
+  "VRLeft": -400,
+  "VRRight": 400,
+  "VRTop": -300,
+  "bgm": "Bgm01/BadGuys",
+  "cloud": 0,
+  "fieldLimit": 0,
+  "fly": 0,
+  "forcedReturn": 999999999,
+  "hideMinimap": 0,
+  "mapMark": "KerningCity",
+  "mobRate": 1,
+  "noMapCmd": 0,
+  "onFirstUserEnter": "",
+  "onUserEnter": "",
+  "returnMap": 103000000,
+  "swim": 0,
+  "town": 1,
+  "version": 10,
+  "mapName": "飞侠的殿堂",
+  "streetName": "废弃都市"
+ },
+ "backgroundMusic": "Bgm01/BadGuys",
+ "returnMap": 103000000,
+ "forcedReturn": 999999999,
+ "mobRate": 1,
+ "isTown": true,
+ "mapMark": "KerningCity",
+ "miniMap": {
+  "centerX": 0,
+  "centerY": 0,
+  "width": 0,
+  "height": 0,
+  "magnification": 0,
+  "canvasFile": "",
+  "canvasWidth": 0,
+  "canvasHeight": 0,
+  "canvasSource": "none"
+ },
+ "vrBounds": [
+  -400,
+  -300,
+  400,
+  300
+ ],
+ "footholds": {
+  "1": {
+   "id": 1,
+   "layerId": 1,
+   "groupId": 1,
+   "x1": -87,
+   "y1": -6,
+   "x2": 93,
+   "y2": -6,
+   "next": 0,
+   "prev": 0
+  },
+  "2": {
+   "id": 2,
+   "layerId": 1,
+   "groupId": 1,
+   "x1": -160,
+   "y1": 72,
+   "x2": -65,
+   "y2": 72,
+   "next": 0,
+   "prev": 0
+  },
+  "3": {
+   "id": 3,
+   "layerId": 3,
+   "groupId": 0,
+   "x1": -400,
+   "y1": 157,
+   "x2": 400,
+   "y2": 157,
+   "next": 0,
+   "prev": 0
+  }
+ },
+ "ladderRopes": [],
+ "ladderStyles": [],
+ "portals": [
+  {
+   "index": 0,
+   "portalName": "sp",
+   "toName": "",
+   "type": 0,
+   "toMap": 999999999,
+   "x": -223,
+   "y": 145,
+   "_raw": {
+    "horizontalImpact": 0,
+    "pn": "sp",
+    "pt": 0,
+    "tm": 999999999,
+    "tn": "",
+    "x": -223,
+    "y": 145
+   }
+  },
+  {
+   "index": 1,
+   "portalName": "out00",
+   "toName": "rank00",
+   "type": 2,
+   "toMap": 103000003,
+   "x": 310,
+   "y": 154,
+   "_raw": {
+    "horizontalImpact": 0,
+    "pn": "out00",
+    "pt": 2,
+    "tm": 103000003,
+    "tn": "rank00",
+    "x": 310,
+    "y": 154
+   }
+  }
+ ],
+ "mobs": [],
+ "npcs": [
+  {
+   "index": 0,
+   "id": 9901300,
+   "x": -1,
+   "y": -18,
+   "footholdId": 1,
+   "walkAreaX1": -51,
+   "walkAreaX2": 49,
+   "hidden": false,
+   "flip": false,
+   "mobTime": 0,
+   "_raw": {
+    "cy": -6,
+    "f": 0,
+    "fh": 1,
+    "hide": 0,
+    "id": "9901300",
+    "mobTime": 0,
+    "rx0": -51,
+    "rx1": 49,
+    "type": "n",
+    "x": -1,
+    "y": -18
+   }
+  },
+  {
+   "index": 1,
+   "id": 9901301,
+   "x": -117,
+   "y": 56,
+   "footholdId": 2,
+   "walkAreaX1": -140,
+   "walkAreaX2": -67,
+   "hidden": false,
+   "flip": false,
+   "mobTime": 0,
+   "_raw": {
+    "cy": 72,
+    "f": 0,
+    "fh": 2,
+    "hide": 0,
+    "id": "9901301",
+    "mobTime": 0,
+    "rx0": -140,
+    "rx1": -67,
+    "type": "n",
+    "x": -117,
+    "y": 56
+   }
+  }
+ ],
+ "otherLife": [],
+ "reactors": [],
+ "geometryReady": true,
+ "standableFootholds": 3
+}

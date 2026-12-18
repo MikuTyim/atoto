@@ -1,0 +1,461 @@
+{
+ "schema": "cn-map-library-v2",
+ "mapId": 200000112,
+ "mapName": "候船室<开往魔法密林>",
+ "streetName": "神秘岛",
+ "source": {
+  "bundle": "json_573635e18aaf09bb1af0a8f165b71c75.bundle",
+  "containerPath": "Assets/WzAssets/Json/Map/Map/Map2/200000112.wzjson",
+  "format": "MapleStory Classic WZJS v5"
+ },
+ "mapInfo": {
+  "VRBottom": 120,
+  "VRLeft": -900,
+  "VRRight": 1080,
+  "VRTop": -1510,
+  "bgm": "Bgm04/Shinin'Harbor",
+  "cloud": 0,
+  "fieldLimit": 393342,
+  "forcedReturn": 200000100,
+  "hideMinimap": 0,
+  "mapMark": "Orbis",
+  "mobRate": 1,
+  "returnMap": 200000100,
+  "swim": 0,
+  "town": 1,
+  "version": 10,
+  "mapName": "候船室<开往魔法密林>",
+  "streetName": "神秘岛"
+ },
+ "backgroundMusic": "Bgm04/Shinin'Harbor",
+ "returnMap": 200000100,
+ "forcedReturn": 200000100,
+ "mobRate": 1,
+ "isTown": true,
+ "mapMark": "Orbis",
+ "miniMap": {
+  "centerX": 732,
+  "centerY": 1294,
+  "width": 1850,
+  "height": 1486,
+  "magnification": 4,
+  "canvasFile": "200000112.png",
+  "canvasWidth": 115,
+  "canvasHeight": 92,
+  "canvasSource": "asset",
+  "sprite": "miniMap/canvas"
+ },
+ "vrBounds": [
+  -900,
+  -1510,
+  1080,
+  120
+ ],
+ "footholds": {
+  "1": {
+   "id": 1,
+   "layerId": 1,
+   "groupId": 1,
+   "x1": -484,
+   "y1": -1353,
+   "x2": -484,
+   "y2": -576,
+   "next": 2,
+   "prev": 0
+  },
+  "2": {
+   "id": 2,
+   "layerId": 1,
+   "groupId": 1,
+   "x1": -484,
+   "y1": -576,
+   "x2": -328,
+   "y2": -556,
+   "next": 3,
+   "prev": 1
+  },
+  "3": {
+   "id": 3,
+   "layerId": 1,
+   "groupId": 1,
+   "x1": -328,
+   "y1": -556,
+   "x2": -258,
+   "y2": -489,
+   "next": 4,
+   "prev": 2
+  },
+  "4": {
+   "id": 4,
+   "layerId": 1,
+   "groupId": 1,
+   "x1": -258,
+   "y1": -489,
+   "x2": -197,
+   "y2": -440,
+   "next": 5,
+   "prev": 3
+  },
+  "5": {
+   "id": 5,
+   "layerId": 1,
+   "groupId": 1,
+   "x1": -197,
+   "y1": -440,
+   "x2": -197,
+   "y2": -386,
+   "next": 6,
+   "prev": 4
+  },
+  "6": {
+   "id": 6,
+   "layerId": 1,
+   "groupId": 1,
+   "x1": -197,
+   "y1": -386,
+   "x2": -154,
+   "y2": -386,
+   "next": 7,
+   "prev": 5
+  },
+  "7": {
+   "id": 7,
+   "layerId": 1,
+   "groupId": 1,
+   "x1": -154,
+   "y1": -386,
+   "x2": -154,
+   "y2": -334,
+   "next": 8,
+   "prev": 6
+  },
+  "8": {
+   "id": 8,
+   "layerId": 1,
+   "groupId": 1,
+   "x1": -154,
+   "y1": -334,
+   "x2": -38,
+   "y2": -334,
+   "next": 18,
+   "prev": 7
+  },
+  "9": {
+   "id": 9,
+   "layerId": 1,
+   "groupId": 1,
+   "x1": 150,
+   "y1": -334,
+   "x2": 333,
+   "y2": -344,
+   "next": 10,
+   "prev": 21
+  },
+  "10": {
+   "id": 10,
+   "layerId": 1,
+   "groupId": 1,
+   "x1": 333,
+   "y1": -344,
+   "x2": 663,
+   "y2": -387,
+   "next": 11,
+   "prev": 9
+  },
+  "11": {
+   "id": 11,
+   "layerId": 1,
+   "groupId": 1,
+   "x1": 663,
+   "y1": -387,
+   "x2": 663,
+   "y2": -1353,
+   "next": 0,
+   "prev": 10
+  },
+  "12": {
+   "id": 12,
+   "layerId": 1,
+   "groupId": 1,
+   "x1": 133,
+   "y1": -386,
+   "x2": 221,
+   "y2": -386,
+   "next": 13,
+   "prev": 0
+  },
+  "13": {
+   "id": 13,
+   "layerId": 1,
+   "groupId": 1,
+   "x1": 221,
+   "y1": -386,
+   "x2": 221,
+   "y2": -431,
+   "next": 14,
+   "prev": 12
+  },
+  "14": {
+   "id": 14,
+   "layerId": 1,
+   "groupId": 1,
+   "x1": 221,
+   "y1": -431,
+   "x2": 322,
+   "y2": -431,
+   "next": 15,
+   "prev": 13
+  },
+  "15": {
+   "id": 15,
+   "layerId": 1,
+   "groupId": 1,
+   "x1": 322,
+   "y1": -431,
+   "x2": 322,
+   "y2": -652,
+   "next": 0,
+   "prev": 14
+  },
+  "16": {
+   "id": 16,
+   "layerId": 1,
+   "groupId": 1,
+   "x1": -124,
+   "y1": -454,
+   "x2": 92,
+   "y2": -454,
+   "next": 0,
+   "prev": 0
+  },
+  "17": {
+   "id": 17,
+   "layerId": 1,
+   "groupId": 1,
+   "x1": -38,
+   "y1": -334,
+   "x2": -38,
+   "y2": -19,
+   "next": 19,
+   "prev": 8
+  },
+  "18": {
+   "id": 18,
+   "layerId": 1,
+   "groupId": 1,
+   "x1": -38,
+   "y1": -334,
+   "x2": 61,
+   "y2": -334,
+   "next": 21,
+   "prev": 8
+  },
+  "19": {
+   "id": 19,
+   "layerId": 1,
+   "groupId": 1,
+   "x1": -38,
+   "y1": -19,
+   "x2": 61,
+   "y2": -19,
+   "next": 20,
+   "prev": 17
+  },
+  "20": {
+   "id": 20,
+   "layerId": 1,
+   "groupId": 1,
+   "x1": 61,
+   "y1": -19,
+   "x2": 61,
+   "y2": -334,
+   "next": 21,
+   "prev": 19
+  },
+  "21": {
+   "id": 21,
+   "layerId": 1,
+   "groupId": 1,
+   "x1": 61,
+   "y1": -334,
+   "x2": 150,
+   "y2": -334,
+   "next": 9,
+   "prev": 18
+  },
+  "22": {
+   "id": 22,
+   "layerId": 1,
+   "groupId": 1,
+   "x1": -40,
+   "y1": -1137,
+   "x2": -40,
+   "y2": -1115,
+   "next": 23,
+   "prev": 0
+  },
+  "23": {
+   "id": 23,
+   "layerId": 1,
+   "groupId": 1,
+   "x1": -40,
+   "y1": -1115,
+   "x2": 9,
+   "y2": -1115,
+   "next": 24,
+   "prev": 22
+  },
+  "24": {
+   "id": 24,
+   "layerId": 1,
+   "groupId": 1,
+   "x1": 9,
+   "y1": -1115,
+   "x2": 9,
+   "y2": -1137,
+   "next": 0,
+   "prev": 23
+  },
+  "25": {
+   "id": 25,
+   "layerId": 1,
+   "groupId": 1,
+   "x1": -152,
+   "y1": -1063,
+   "x2": 306,
+   "y2": -794,
+   "next": 0,
+   "prev": 0
+  },
+  "26": {
+   "id": 26,
+   "layerId": 1,
+   "groupId": 1,
+   "x1": -413,
+   "y1": -1008,
+   "x2": 331,
+   "y2": -778,
+   "next": 0,
+   "prev": 0
+  },
+  "27": {
+   "id": 27,
+   "layerId": 1,
+   "groupId": 1,
+   "x1": -365,
+   "y1": -750,
+   "x2": 291,
+   "y2": -768,
+   "next": 0,
+   "prev": 0
+  },
+  "28": {
+   "id": 28,
+   "layerId": 1,
+   "groupId": 1,
+   "x1": -281,
+   "y1": -546,
+   "x2": 292,
+   "y2": -750,
+   "next": 0,
+   "prev": 0
+  },
+  "29": {
+   "id": 29,
+   "layerId": 1,
+   "groupId": 1,
+   "x1": -155,
+   "y1": -451,
+   "x2": 299,
+   "y2": -739,
+   "next": 0,
+   "prev": 0
+  }
+ },
+ "ladderRopes": [],
+ "ladderStyles": [],
+ "portals": [
+  {
+   "index": 0,
+   "portalName": "sp",
+   "toName": "",
+   "type": 0,
+   "toMap": 999999999,
+   "x": -128,
+   "y": -413,
+   "_raw": {
+    "pn": "sp",
+    "pt": 0,
+    "tm": 999999999,
+    "tn": "",
+    "x": -128,
+    "y": -413
+   }
+  },
+  {
+   "index": 1,
+   "portalName": "h002",
+   "toName": "h002_1",
+   "type": 1,
+   "toMap": 200000112,
+   "x": -18,
+   "y": -455,
+   "_raw": {
+    "pn": "h002",
+    "pt": 1,
+    "tm": 200000112,
+    "tn": "h002_1",
+    "x": -18,
+    "y": -455
+   }
+  },
+  {
+   "index": 2,
+   "portalName": "h002_1",
+   "toName": "",
+   "type": 1,
+   "toMap": 999999999,
+   "x": -14,
+   "y": -1117,
+   "_raw": {
+    "pn": "h002_1",
+    "pt": 1,
+    "tm": 999999999,
+    "tn": "",
+    "x": -14,
+    "y": -1117
+   }
+  }
+ ],
+ "mobs": [],
+ "npcs": [
+  {
+   "index": 0,
+   "id": 2012002,
+   "x": 61,
+   "y": -460,
+   "footholdId": 16,
+   "walkAreaX1": 11,
+   "walkAreaX2": 111,
+   "hidden": false,
+   "flip": false,
+   "mobTime": 0,
+   "_raw": {
+    "cy": -454,
+    "f": 0,
+    "fh": 16,
+    "id": "2012002",
+    "mobTime": 0,
+    "rx0": 11,
+    "rx1": 111,
+    "type": "n",
+    "x": 61,
+    "y": -460
+   }
+  }
+ ],
+ "otherLife": [],
+ "reactors": [],
+ "geometryReady": true,
+ "standableFootholds": 19
+}

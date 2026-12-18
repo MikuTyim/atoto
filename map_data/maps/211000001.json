@@ -1,0 +1,642 @@
+{
+ "schema": "cn-map-library-v2",
+ "mapId": 211000001,
+ "mapName": "长老公馆",
+ "streetName": "神秘岛",
+ "source": {
+  "bundle": "json_573635e18aaf09bb1af0a8f165b71c75.bundle",
+  "containerPath": "Assets/WzAssets/Json/Map/Map/Map2/211000001.wzjson",
+  "format": "MapleStory Classic WZJS v5"
+ },
+ "mapInfo": {
+  "VRBottom": 300,
+  "VRLeft": -400,
+  "VRRight": 400,
+  "VRTop": -800,
+  "bgm": "Bgm03/SnowyVillage",
+  "cloud": 0,
+  "fieldLimit": 0,
+  "forcedReturn": 999999999,
+  "hideMinimap": 0,
+  "mapMark": "ElNath",
+  "mobRate": 1,
+  "returnMap": 211000000,
+  "town": 1,
+  "version": 10,
+  "mapName": "长老公馆",
+  "streetName": "神秘岛"
+ },
+ "backgroundMusic": "Bgm03/SnowyVillage",
+ "returnMap": 211000000,
+ "forcedReturn": 999999999,
+ "mobRate": 1,
+ "isTown": true,
+ "mapMark": "ElNath",
+ "miniMap": {
+  "centerX": 448,
+  "centerY": 950,
+  "width": 896,
+  "height": 1298,
+  "magnification": 4,
+  "canvasFile": "211000001.png",
+  "canvasWidth": 56,
+  "canvasHeight": 81,
+  "canvasSource": "asset",
+  "sprite": "miniMap/canvas"
+ },
+ "vrBounds": [
+  -400,
+  -800,
+  400,
+  300
+ ],
+ "footholds": {
+  "1": {
+   "id": 1,
+   "layerId": 1,
+   "groupId": 0,
+   "x1": -400,
+   "y1": -97,
+   "x2": 400,
+   "y2": -97,
+   "next": 0,
+   "prev": 0
+  },
+  "2": {
+   "id": 2,
+   "layerId": 1,
+   "groupId": 0,
+   "x1": -400,
+   "y1": -341,
+   "x2": 400,
+   "y2": -341,
+   "next": 0,
+   "prev": 0
+  },
+  "3": {
+   "id": 3,
+   "layerId": 1,
+   "groupId": 0,
+   "x1": -293,
+   "y1": -302,
+   "x2": -186,
+   "y2": -302,
+   "next": 0,
+   "prev": 0
+  },
+  "4": {
+   "id": 4,
+   "layerId": 1,
+   "groupId": 0,
+   "x1": -273,
+   "y1": -277,
+   "x2": -166,
+   "y2": -277,
+   "next": 0,
+   "prev": 0
+  },
+  "5": {
+   "id": 5,
+   "layerId": 1,
+   "groupId": 0,
+   "x1": -251,
+   "y1": -252,
+   "x2": -144,
+   "y2": -252,
+   "next": 0,
+   "prev": 0
+  },
+  "6": {
+   "id": 6,
+   "layerId": 1,
+   "groupId": 0,
+   "x1": -229,
+   "y1": -227,
+   "x2": -122,
+   "y2": -227,
+   "next": 0,
+   "prev": 0
+  },
+  "7": {
+   "id": 7,
+   "layerId": 1,
+   "groupId": 0,
+   "x1": -208,
+   "y1": -203,
+   "x2": -101,
+   "y2": -203,
+   "next": 0,
+   "prev": 0
+  },
+  "8": {
+   "id": 8,
+   "layerId": 1,
+   "groupId": 0,
+   "x1": -184,
+   "y1": -179,
+   "x2": -77,
+   "y2": -179,
+   "next": 0,
+   "prev": 0
+  },
+  "9": {
+   "id": 9,
+   "layerId": 1,
+   "groupId": 0,
+   "x1": -161,
+   "y1": -155,
+   "x2": -56,
+   "y2": -155,
+   "next": 0,
+   "prev": 0
+  },
+  "10": {
+   "id": 10,
+   "layerId": 1,
+   "groupId": 0,
+   "x1": -141,
+   "y1": -131,
+   "x2": -36,
+   "y2": -131,
+   "next": 0,
+   "prev": 0
+  },
+  "11": {
+   "id": 11,
+   "layerId": 1,
+   "groupId": 0,
+   "x1": -121,
+   "y1": -106,
+   "x2": -16,
+   "y2": -106,
+   "next": 0,
+   "prev": 0
+  },
+  "12": {
+   "id": 12,
+   "layerId": 1,
+   "groupId": 0,
+   "x1": 241,
+   "y1": -161,
+   "x2": 355,
+   "y2": -161,
+   "next": 13,
+   "prev": 0
+  },
+  "13": {
+   "id": 13,
+   "layerId": 1,
+   "groupId": 0,
+   "x1": 355,
+   "y1": -161,
+   "x2": 355,
+   "y2": -315,
+   "next": 0,
+   "prev": 12
+  },
+  "14": {
+   "id": 14,
+   "layerId": 1,
+   "groupId": 0,
+   "x1": 219,
+   "y1": -136,
+   "x2": 345,
+   "y2": -136,
+   "next": 0,
+   "prev": 0
+  },
+  "15": {
+   "id": 15,
+   "layerId": 1,
+   "groupId": 0,
+   "x1": 197,
+   "y1": -111,
+   "x2": 323,
+   "y2": -111,
+   "next": 0,
+   "prev": 0
+  },
+  "16": {
+   "id": 16,
+   "layerId": 1,
+   "groupId": 6,
+   "x1": -400,
+   "y1": -598,
+   "x2": 400,
+   "y2": -598,
+   "next": 0,
+   "prev": 0
+  },
+  "17": {
+   "id": 17,
+   "layerId": 1,
+   "groupId": 6,
+   "x1": 304,
+   "y1": -546,
+   "x2": 400,
+   "y2": -546,
+   "next": 0,
+   "prev": 0
+  },
+  "18": {
+   "id": 18,
+   "layerId": 1,
+   "groupId": 6,
+   "x1": 282,
+   "y1": -521,
+   "x2": 389,
+   "y2": -521,
+   "next": 0,
+   "prev": 0
+  },
+  "19": {
+   "id": 19,
+   "layerId": 1,
+   "groupId": 6,
+   "x1": 260,
+   "y1": -496,
+   "x2": 367,
+   "y2": -496,
+   "next": 0,
+   "prev": 0
+  },
+  "20": {
+   "id": 20,
+   "layerId": 1,
+   "groupId": 6,
+   "x1": 239,
+   "y1": -471,
+   "x2": 346,
+   "y2": -471,
+   "next": 0,
+   "prev": 0
+  },
+  "21": {
+   "id": 21,
+   "layerId": 1,
+   "groupId": 6,
+   "x1": 215,
+   "y1": -447,
+   "x2": 324,
+   "y2": -447,
+   "next": 0,
+   "prev": 0
+  },
+  "22": {
+   "id": 22,
+   "layerId": 1,
+   "groupId": 6,
+   "x1": 191,
+   "y1": -423,
+   "x2": 300,
+   "y2": -423,
+   "next": 0,
+   "prev": 0
+  },
+  "23": {
+   "id": 23,
+   "layerId": 1,
+   "groupId": 6,
+   "x1": 171,
+   "y1": -399,
+   "x2": 277,
+   "y2": -399,
+   "next": 0,
+   "prev": 0
+  },
+  "24": {
+   "id": 24,
+   "layerId": 1,
+   "groupId": 6,
+   "x1": 153,
+   "y1": -375,
+   "x2": 257,
+   "y2": -375,
+   "next": 0,
+   "prev": 0
+  },
+  "25": {
+   "id": 25,
+   "layerId": 1,
+   "groupId": 6,
+   "x1": 132,
+   "y1": -350,
+   "x2": 238,
+   "y2": -350,
+   "next": 0,
+   "prev": 0
+  },
+  "26": {
+   "id": 26,
+   "layerId": 1,
+   "groupId": 6,
+   "x1": -334,
+   "y1": -383,
+   "x2": -267,
+   "y2": -383,
+   "next": 0,
+   "prev": 0
+  },
+  "27": {
+   "id": 27,
+   "layerId": 1,
+   "groupId": 6,
+   "x1": -338,
+   "y1": -421,
+   "x2": -268,
+   "y2": -421,
+   "next": 0,
+   "prev": 0
+  },
+  "28": {
+   "id": 28,
+   "layerId": 1,
+   "groupId": 6,
+   "x1": -337,
+   "y1": -459,
+   "x2": -267,
+   "y2": -459,
+   "next": 0,
+   "prev": 0
+  },
+  "29": {
+   "id": 29,
+   "layerId": 2,
+   "groupId": 1,
+   "x1": -400,
+   "y1": 189,
+   "x2": 400,
+   "y2": 189,
+   "next": 0,
+   "prev": 0
+  }
+ },
+ "ladderRopes": [
+  {
+   "id": 1,
+   "x": -296,
+   "y1": -596,
+   "y2": -467,
+   "isLadder": true,
+   "page": 2,
+   "uf": 1,
+   "style": "ladder_2",
+   "templateId": "ladder_2",
+   "_raw": {
+    "l": 1,
+    "page": 2,
+    "uf": 1,
+    "x": -296,
+    "y1": -596,
+    "y2": -467
+   }
+  },
+  {
+   "id": 2,
+   "x": -296,
+   "y1": -95,
+   "y2": 169,
+   "isLadder": true,
+   "page": 2,
+   "uf": 1,
+   "style": "ladder_2",
+   "templateId": "ladder_2",
+   "_raw": {
+    "l": 1,
+    "page": 2,
+    "uf": 1,
+    "x": -296,
+    "y1": -95,
+    "y2": 169
+   }
+  },
+  {
+   "id": 3,
+   "x": -337,
+   "y1": -339,
+   "y2": -231,
+   "isLadder": true,
+   "page": 2,
+   "uf": 1,
+   "style": "ladder_2",
+   "templateId": "ladder_2",
+   "_raw": {
+    "l": 1,
+    "page": 2,
+    "uf": 1,
+    "x": -337,
+    "y1": -339,
+    "y2": -231
+   }
+  }
+ ],
+ "ladderStyles": [
+  "ladder_2"
+ ],
+ "portals": [
+  {
+   "index": 0,
+   "portalName": "sp",
+   "toName": "",
+   "type": 0,
+   "toMap": 999999999,
+   "x": 146,
+   "y": -174,
+   "_raw": {
+    "pn": "sp",
+    "pt": 0,
+    "tm": 999999999,
+    "tn": "",
+    "x": 146,
+    "y": -174
+   }
+  },
+  {
+   "index": 1,
+   "portalName": "sp",
+   "toName": "",
+   "type": 0,
+   "toMap": 999999999,
+   "x": -238,
+   "y": -414,
+   "_raw": {
+    "pn": "sp",
+    "pt": 0,
+    "tm": 999999999,
+    "tn": "",
+    "x": -238,
+    "y": -414
+   }
+  },
+  {
+   "index": 2,
+   "portalName": "out00",
+   "toName": "in01",
+   "type": 1,
+   "toMap": 211000000,
+   "x": 301,
+   "y": -162,
+   "_raw": {
+    "pn": "out00",
+    "pt": 1,
+    "tm": 211000000,
+    "tn": "in01",
+    "x": 301,
+    "y": -162
+   }
+  }
+ ],
+ "mobs": [],
+ "npcs": [
+  {
+   "index": 0,
+   "id": 2020008,
+   "x": -207,
+   "y": -98,
+   "footholdId": 1,
+   "walkAreaX1": -257,
+   "walkAreaX2": -157,
+   "hidden": false,
+   "flip": false,
+   "mobTime": 0,
+   "_raw": {
+    "cy": -97,
+    "f": 0,
+    "fh": 1,
+    "id": "2020008",
+    "mobTime": 0,
+    "rx0": -257,
+    "rx1": -157,
+    "type": "n",
+    "x": -207,
+    "y": -98
+   }
+  },
+  {
+   "index": 1,
+   "id": 2020010,
+   "x": -109,
+   "y": -599,
+   "footholdId": 16,
+   "walkAreaX1": -159,
+   "walkAreaX2": -59,
+   "hidden": false,
+   "flip": false,
+   "mobTime": 0,
+   "_raw": {
+    "cy": -598,
+    "f": 0,
+    "fh": 16,
+    "id": "2020010",
+    "mobTime": 0,
+    "rx0": -159,
+    "rx1": -59,
+    "type": "n",
+    "x": -109,
+    "y": -599
+   }
+  },
+  {
+   "index": 2,
+   "id": 2020011,
+   "x": -139,
+   "y": -342,
+   "footholdId": 2,
+   "walkAreaX1": -189,
+   "walkAreaX2": -89,
+   "hidden": false,
+   "flip": false,
+   "mobTime": 0,
+   "_raw": {
+    "cy": -341,
+    "f": 0,
+    "fh": 2,
+    "id": "2020011",
+    "mobTime": 0,
+    "rx0": -189,
+    "rx1": -89,
+    "type": "n",
+    "x": -139,
+    "y": -342
+   }
+  },
+  {
+   "index": 3,
+   "id": 2020009,
+   "x": 298,
+   "y": -350,
+   "footholdId": 2,
+   "walkAreaX1": 248,
+   "walkAreaX2": 348,
+   "hidden": false,
+   "flip": false,
+   "mobTime": 0,
+   "_raw": {
+    "cy": -341,
+    "f": 0,
+    "fh": 2,
+    "id": "2020009",
+    "mobTime": 0,
+    "rx0": 248,
+    "rx1": 348,
+    "type": "n",
+    "x": 298,
+    "y": -350
+   }
+  },
+  {
+   "index": 4,
+   "id": 2022003,
+   "x": 299,
+   "y": 185,
+   "footholdId": 29,
+   "walkAreaX1": 249,
+   "walkAreaX2": 349,
+   "hidden": false,
+   "flip": false,
+   "mobTime": 0,
+   "_raw": {
+    "cy": 189,
+    "f": 0,
+    "fh": 29,
+    "hide": 0,
+    "id": "2022003",
+    "mobTime": 0,
+    "rx0": 249,
+    "rx1": 349,
+    "type": "n",
+    "x": 299,
+    "y": 185
+   }
+  },
+  {
+   "index": 5,
+   "id": 2020013,
+   "x": 104,
+   "y": -100,
+   "footholdId": 1,
+   "walkAreaX1": 54,
+   "walkAreaX2": 154,
+   "hidden": false,
+   "flip": false,
+   "mobTime": 0,
+   "_raw": {
+    "cy": -97,
+    "f": 0,
+    "fh": 1,
+    "hide": 0,
+    "id": "2020013",
+    "mobTime": 0,
+    "rx0": 54,
+    "rx1": 154,
+    "type": "n",
+    "x": 104,
+    "y": -100
+   }
+  }
+ ],
+ "otherLife": [],
+ "reactors": [],
+ "geometryReady": true,
+ "standableFootholds": 28
+}

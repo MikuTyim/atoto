@@ -3,6 +3,7 @@ __pycache__/
 *.egg-info/
 .venv/
 venv/
+.bootstrap/
 .env
 *.log
 .pytest_cache/
@@ -11,3 +12,5 @@ venv/
 logs/
 *.onnx
 *.pt
+models/*.onnx
+models/*.pt

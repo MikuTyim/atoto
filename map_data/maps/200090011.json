@@ -1,0 +1,614 @@
+{
+ "schema": "cn-map-library-v2",
+ "mapId": 200090011,
+ "mapName": "船仓<开往天空之城>",
+ "streetName": "航海中",
+ "source": {
+  "bundle": "json_573635e18aaf09bb1af0a8f165b71c75.bundle",
+  "containerPath": "Assets/WzAssets/Json/Map/Map/Map2/200090011.wzjson",
+  "format": "MapleStory Classic WZJS v5"
+ },
+ "mapInfo": {
+  "VRBottom": 300,
+  "VRLeft": -400,
+  "VRRight": 400,
+  "VRTop": -300,
+  "bgm": "Bgm04/UponTheSky",
+  "cloud": 0,
+  "fieldLimit": 401534,
+  "forcedReturn": 101000300,
+  "hideMinimap": 0,
+  "mapMark": "Ellinia",
+  "mobRate": 1,
+  "returnMap": 101000300,
+  "swim": 0,
+  "town": 1,
+  "version": 10,
+  "mapName": "船仓<开往天空之城>",
+  "streetName": "航海中"
+ },
+ "backgroundMusic": "Bgm04/UponTheSky",
+ "returnMap": 101000300,
+ "forcedReturn": 101000300,
+ "mobRate": 1,
+ "isTown": true,
+ "mapMark": "Ellinia",
+ "miniMap": {
+  "centerX": 0,
+  "centerY": 0,
+  "width": 0,
+  "height": 0,
+  "magnification": 0,
+  "canvasFile": "",
+  "canvasWidth": 0,
+  "canvasHeight": 0,
+  "canvasSource": "none"
+ },
+ "vrBounds": [
+  -400,
+  -300,
+  400,
+  300
+ ],
+ "footholds": {
+  "1": {
+   "id": 1,
+   "layerId": 1,
+   "groupId": 2,
+   "x1": 322,
+   "y1": 94,
+   "x2": 398,
+   "y2": 94,
+   "next": 2,
+   "prev": 3
+  },
+  "2": {
+   "id": 2,
+   "layerId": 1,
+   "groupId": 2,
+   "x1": 398,
+   "y1": 94,
+   "x2": 398,
+   "y2": 120,
+   "next": 0,
+   "prev": 1
+  },
+  "3": {
+   "id": 3,
+   "layerId": 1,
+   "groupId": 2,
+   "x1": 270,
+   "y1": 94,
+   "x2": 322,
+   "y2": 94,
+   "next": 1,
+   "prev": 4
+  },
+  "4": {
+   "id": 4,
+   "layerId": 1,
+   "groupId": 2,
+   "x1": 180,
+   "y1": 94,
+   "x2": 270,
+   "y2": 94,
+   "next": 3,
+   "prev": 6
+  },
+  "5": {
+   "id": 5,
+   "layerId": 1,
+   "groupId": 2,
+   "x1": 0,
+   "y1": 94,
+   "x2": 90,
+   "y2": 94,
+   "next": 6,
+   "prev": 8
+  },
+  "6": {
+   "id": 6,
+   "layerId": 1,
+   "groupId": 2,
+   "x1": 90,
+   "y1": 94,
+   "x2": 180,
+   "y2": 94,
+   "next": 4,
+   "prev": 5
+  },
+  "7": {
+   "id": 7,
+   "layerId": 1,
+   "groupId": 2,
+   "x1": -360,
+   "y1": 94,
+   "x2": -322,
+   "y2": 94,
+   "next": 13,
+   "prev": 12
+  },
+  "8": {
+   "id": 8,
+   "layerId": 1,
+   "groupId": 2,
+   "x1": -90,
+   "y1": 94,
+   "x2": 0,
+   "y2": 94,
+   "next": 5,
+   "prev": 9
+  },
+  "9": {
+   "id": 9,
+   "layerId": 1,
+   "groupId": 2,
+   "x1": -180,
+   "y1": 94,
+   "x2": -90,
+   "y2": 94,
+   "next": 8,
+   "prev": 10
+  },
+  "10": {
+   "id": 10,
+   "layerId": 1,
+   "groupId": 2,
+   "x1": -270,
+   "y1": 94,
+   "x2": -180,
+   "y2": 94,
+   "next": 9,
+   "prev": 13
+  },
+  "11": {
+   "id": 11,
+   "layerId": 1,
+   "groupId": 2,
+   "x1": -398,
+   "y1": 120,
+   "x2": -398,
+   "y2": 94,
+   "next": 12,
+   "prev": 0
+  },
+  "12": {
+   "id": 12,
+   "layerId": 1,
+   "groupId": 2,
+   "x1": -398,
+   "y1": 94,
+   "x2": -360,
+   "y2": 94,
+   "next": 7,
+   "prev": 11
+  },
+  "13": {
+   "id": 13,
+   "layerId": 1,
+   "groupId": 2,
+   "x1": -322,
+   "y1": 94,
+   "x2": -270,
+   "y2": 94,
+   "next": 10,
+   "prev": 7
+  },
+  "14": {
+   "id": 14,
+   "layerId": 1,
+   "groupId": 2,
+   "x1": -373,
+   "y1": 57,
+   "x2": -332,
+   "y2": 58,
+   "next": 15,
+   "prev": 0
+  },
+  "15": {
+   "id": 15,
+   "layerId": 1,
+   "groupId": 2,
+   "x1": -332,
+   "y1": 58,
+   "x2": -312,
+   "y2": 57,
+   "next": 16,
+   "prev": 14
+  },
+  "16": {
+   "id": 16,
+   "layerId": 1,
+   "groupId": 2,
+   "x1": -312,
+   "y1": 57,
+   "x2": -301,
+   "y2": 57,
+   "next": 17,
+   "prev": 15
+  },
+  "17": {
+   "id": 17,
+   "layerId": 1,
+   "groupId": 2,
+   "x1": -301,
+   "y1": 57,
+   "x2": -297,
+   "y2": 60,
+   "next": 0,
+   "prev": 16
+  },
+  "18": {
+   "id": 18,
+   "layerId": 1,
+   "groupId": 2,
+   "x1": -362,
+   "y1": 24,
+   "x2": -355,
+   "y2": 20,
+   "next": 19,
+   "prev": 0
+  },
+  "19": {
+   "id": 19,
+   "layerId": 1,
+   "groupId": 2,
+   "x1": -355,
+   "y1": 20,
+   "x2": -347,
+   "y2": 21,
+   "next": 20,
+   "prev": 18
+  },
+  "20": {
+   "id": 20,
+   "layerId": 1,
+   "groupId": 2,
+   "x1": -347,
+   "y1": 21,
+   "x2": -330,
+   "y2": 20,
+   "next": 21,
+   "prev": 19
+  },
+  "21": {
+   "id": 21,
+   "layerId": 1,
+   "groupId": 2,
+   "x1": -330,
+   "y1": 20,
+   "x2": -319,
+   "y2": 21,
+   "next": 22,
+   "prev": 20
+  },
+  "22": {
+   "id": 22,
+   "layerId": 1,
+   "groupId": 2,
+   "x1": -319,
+   "y1": 21,
+   "x2": -316,
+   "y2": 23,
+   "next": 0,
+   "prev": 21
+  },
+  "23": {
+   "id": 23,
+   "layerId": 3,
+   "groupId": 0,
+   "x1": -360,
+   "y1": 214,
+   "x2": -322,
+   "y2": 214,
+   "next": 26,
+   "prev": 25
+  },
+  "24": {
+   "id": 24,
+   "layerId": 3,
+   "groupId": 0,
+   "x1": -398,
+   "y1": 240,
+   "x2": -398,
+   "y2": 214,
+   "next": 25,
+   "prev": 0
+  },
+  "25": {
+   "id": 25,
+   "layerId": 3,
+   "groupId": 0,
+   "x1": -398,
+   "y1": 214,
+   "x2": -360,
+   "y2": 214,
+   "next": 23,
+   "prev": 24
+  },
+  "26": {
+   "id": 26,
+   "layerId": 3,
+   "groupId": 0,
+   "x1": -322,
+   "y1": 214,
+   "x2": -270,
+   "y2": 214,
+   "next": 27,
+   "prev": 23
+  },
+  "27": {
+   "id": 27,
+   "layerId": 3,
+   "groupId": 0,
+   "x1": -270,
+   "y1": 214,
+   "x2": -180,
+   "y2": 214,
+   "next": 28,
+   "prev": 26
+  },
+  "28": {
+   "id": 28,
+   "layerId": 3,
+   "groupId": 0,
+   "x1": -180,
+   "y1": 214,
+   "x2": -90,
+   "y2": 214,
+   "next": 29,
+   "prev": 27
+  },
+  "29": {
+   "id": 29,
+   "layerId": 3,
+   "groupId": 0,
+   "x1": -90,
+   "y1": 214,
+   "x2": 0,
+   "y2": 214,
+   "next": 30,
+   "prev": 28
+  },
+  "30": {
+   "id": 30,
+   "layerId": 3,
+   "groupId": 0,
+   "x1": 0,
+   "y1": 214,
+   "x2": 90,
+   "y2": 214,
+   "next": 32,
+   "prev": 29
+  },
+  "31": {
+   "id": 31,
+   "layerId": 3,
+   "groupId": 0,
+   "x1": 270,
+   "y1": 214,
+   "x2": 322,
+   "y2": 214,
+   "next": 34,
+   "prev": 33
+  },
+  "32": {
+   "id": 32,
+   "layerId": 3,
+   "groupId": 0,
+   "x1": 90,
+   "y1": 214,
+   "x2": 180,
+   "y2": 214,
+   "next": 33,
+   "prev": 30
+  },
+  "33": {
+   "id": 33,
+   "layerId": 3,
+   "groupId": 0,
+   "x1": 180,
+   "y1": 214,
+   "x2": 270,
+   "y2": 214,
+   "next": 31,
+   "prev": 32
+  },
+  "34": {
+   "id": 34,
+   "layerId": 3,
+   "groupId": 0,
+   "x1": 322,
+   "y1": 214,
+   "x2": 360,
+   "y2": 214,
+   "next": 35,
+   "prev": 31
+  },
+  "35": {
+   "id": 35,
+   "layerId": 3,
+   "groupId": 0,
+   "x1": 360,
+   "y1": 214,
+   "x2": 398,
+   "y2": 214,
+   "next": 36,
+   "prev": 34
+  },
+  "36": {
+   "id": 36,
+   "layerId": 3,
+   "groupId": 0,
+   "x1": 398,
+   "y1": 214,
+   "x2": 398,
+   "y2": 240,
+   "next": 0,
+   "prev": 35
+  }
+ },
+ "ladderRopes": [
+  {
+   "id": 1,
+   "x": 61,
+   "y1": 96,
+   "y2": 212,
+   "isLadder": true,
+   "page": 2,
+   "uf": 1,
+   "style": "ladder_2",
+   "templateId": "ladder_2",
+   "_raw": {
+    "l": 1,
+    "page": 2,
+    "uf": 1,
+    "x": 61,
+    "y1": 96,
+    "y2": 212
+   }
+  },
+  {
+   "id": 2,
+   "x": -291,
+   "y1": -157,
+   "y2": 38,
+   "isLadder": true,
+   "page": 2,
+   "uf": 0,
+   "style": "ladder_2",
+   "templateId": "ladder_2",
+   "_raw": {
+    "l": 1,
+    "page": 2,
+    "uf": 0,
+    "x": -291,
+    "y1": -157,
+    "y2": 38
+   }
+  }
+ ],
+ "ladderStyles": [
+  "ladder_2"
+ ],
+ "portals": [
+  {
+   "index": 0,
+   "portalName": "sp",
+   "toName": "",
+   "type": 0,
+   "toMap": 999999999,
+   "x": -124,
+   "y": 34,
+   "_raw": {
+    "pn": "sp",
+    "pt": 0,
+    "tm": 999999999,
+    "tn": "",
+    "x": -124,
+    "y": 34
+   }
+  },
+  {
+   "index": 1,
+   "portalName": "sp",
+   "toName": "",
+   "type": 0,
+   "toMap": 999999999,
+   "x": 186,
+   "y": 32,
+   "_raw": {
+    "pn": "sp",
+    "pt": 0,
+    "tm": 999999999,
+    "tn": "",
+    "x": 186,
+    "y": 32
+   }
+  },
+  {
+   "index": 2,
+   "portalName": "st00",
+   "toName": "",
+   "type": 1,
+   "toMap": 999999999,
+   "x": 125,
+   "y": 89,
+   "_raw": {
+    "pn": "st00",
+    "pt": 1,
+    "tm": 999999999,
+    "tn": "",
+    "x": 125,
+    "y": 89
+   }
+  },
+  {
+   "index": 3,
+   "portalName": "st01",
+   "toName": "",
+   "type": 1,
+   "toMap": 999999999,
+   "x": -177,
+   "y": 91,
+   "_raw": {
+    "pn": "st01",
+    "pt": 1,
+    "tm": 999999999,
+    "tn": "",
+    "x": -177,
+    "y": 91
+   }
+  },
+  {
+   "index": 4,
+   "portalName": "out00",
+   "toName": "in00",
+   "type": 3,
+   "toMap": 200090010,
+   "x": -292,
+   "y": -130,
+   "_raw": {
+    "pn": "out00",
+    "pt": 3,
+    "tm": 200090010,
+    "tn": "in00",
+    "x": -292,
+    "y": -130
+   }
+  },
+  {
+   "index": 5,
+   "portalName": "out01",
+   "toName": "under00",
+   "type": 3,
+   "toMap": 200090010,
+   "x": 60,
+   "y": 203,
+   "_raw": {
+    "pn": "out01",
+    "pt": 3,
+    "tm": 200090010,
+    "tn": "under00",
+    "x": 60,
+    "y": 203
+   }
+  }
+ ],
+ "mobs": [],
+ "npcs": [],
+ "otherLife": [],
+ "reactors": [
+  {
+   "index": 0,
+   "id": 9102000,
+   "f": 0,
+   "name": "",
+   "reactorTime": 3600,
+   "x": -134,
+   "y": 78
+  }
+ ],
+ "geometryReady": true,
+ "standableFootholds": 32
+}

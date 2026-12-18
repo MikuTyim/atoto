@@ -1,5 +1,15 @@
 {
   "profile": "default",
+  "backend": "local",
+  "local": {
+    "monitor": 1,
+    "region": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
   "shm": {
     "name": "LocalKVM_Frame_v1",
     "slots": 2,
@@ -33,7 +43,7 @@
   },
   "map_data": {
     "dir": "data/maps",
-    "active_map_id": "",
+    "active_map_id": "101010100",
     "ocr_aliases": "config/map_ocr_aliases.json",
     "title_roi": {
       "nx": 0.0,
@@ -47,12 +57,12 @@
   },
   "minimap": {
     "roi": {
-      "nx": 0.0,
-      "ny": 0.0,
-      "nw": 0.0,
-      "nh": 0.0
+      "nx": 0.014,
+      "ny": 0.07,
+      "nw": 0.145,
+      "nh": 0.35
     },
-    "auto_detect": true,
+    "auto_detect": false,
     "template_threshold": 0.72,
     "scroll_jump_px": 6,
     "scroll_consensus_frames": 3,
@@ -64,7 +74,7 @@
   "vision": {
     "enabled": true,
     "backend": "auto",
-    "model_path": "",
+    "model_path": "models/best.onnx",
     "input_width": 640,
     "input_height": 640,
     "conf": 0.4,
@@ -107,33 +117,33 @@
     "mode": "coexist",
     "patrol_platforms": [],
     "sweeps": 0,
-    "hold_attack_empty_grace_ms": 100,
-    "cast_lock_ms": 180,
+    "hold_attack_empty_grace_ms": 250,
+    "cast_lock_ms": 260,
     "post_teleport_settle_sec": 0.39,
-    "chase_lock_ttl_sec": 0.8,
-    "chase_budget_sec": 1.6,
-    "chase_abort_cooldown_sec": 1.2,
-    "attack_range_px": 110,
+    "chase_lock_ttl_sec": 0.9,
+    "chase_budget_sec": 2.0,
+    "chase_abort_cooldown_sec": 1.4,
+    "attack_range_px": 120,
     "skills": [
       {
         "name": "basic",
         "key": "attack",
         "aoe": false,
-        "reach_x": 95,
+        "reach_x": 100,
         "behind_x": 20,
         "reach_y_up": 60,
         "reach_y_down": 40,
-        "cast_lock_ms": 180
+        "cast_lock_ms": 260
       },
       {
         "name": "aoe_1",
         "key": "skill_1",
         "aoe": true,
-        "reach_x": 150,
-        "behind_x": 40,
-        "reach_y_up": 80,
-        "reach_y_down": 60,
-        "cast_lock_ms": 420
+        "reach_x": 160,
+        "behind_x": 45,
+        "reach_y_up": 90,
+        "reach_y_down": 70,
+        "cast_lock_ms": 520
       }
     ]
   },
@@ -153,7 +163,10 @@
     },
     "read_hz": 10,
     "ocr_interval_sec": 10.0,
-    "exp_window_sec": 600
+    "exp_window_sec": 600,
+    "target_exp_h": 1200000,
+    "theoretical_exp_h": 1500000,
+    "session_minutes": 15.0
   },
   "override_server": {
     "enabled": true,

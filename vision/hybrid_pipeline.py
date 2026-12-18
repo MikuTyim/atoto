@@ -25,10 +25,13 @@ except Exception:  # pragma: no cover
 from .cv_interframe_tracker import CameraShift, InterframeTracker, estimate_camera_shift
 from .yolo_detector import Detection, YoloDetector
 
-MOB_CLASSES = ("mob",)
+# This deployment's YOLO model emits the green slimes as player_* classes, so
+# those are attack mobs here (not the local player). The local player anchor is
+# instead derived from the minimap yellow dot, so PLAYER_CLASSES stays empty.
+MOB_CLASSES = ("mob", "player_left", "player_center", "player_right")
 DYING_CLASSES = ("mob_dying",)
 DROP_CLASSES = ("drop",)
-PLAYER_CLASSES = ("player_left", "player_center", "player_right")
+PLAYER_CLASSES = ()
 
 _COLORS = {
     "mob": (60, 200, 255),
@@ -252,6 +255,8 @@ class HybridPipeline:
                 "show_box_labels": self.show_box_labels,
                 "tracker": self.tracker.stats_dict(),
                 "paused": self._paused.is_set(),
+                "snapshot_detections": len(self._snapshot.detections),
+                "snapshot_mobs": len(self._snapshot.mobs),
             }
         )
         return payload

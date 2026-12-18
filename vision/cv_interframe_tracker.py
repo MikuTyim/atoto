@@ -177,7 +177,8 @@ class InterframeTracker:
             track.misses = 0
             track.box = (float(sx1 + max_loc[0]), float(sy1 + max_loc[1]),
                          float(sx1 + max_loc[0] + tw), float(sy1 + max_loc[1] + th))
-            track.template = self._extract(frame, track.box) or track.template
+            extracted = self._extract(frame, track.box)
+            track.template = extracted if extracted is not None else track.template
         else:
             track.misses += 1
 
@@ -199,7 +200,8 @@ class InterframeTracker:
                 track.box = (detection.x1, detection.y1, detection.x2, detection.y2)
                 track.conf = detection.conf
                 track.misses = 0
-                track.template = self._extract(frame, track.box) or track.template
+                extracted = self._extract(frame, track.box)
+                track.template = extracted if extracted is not None else track.template
                 new_tracks.append(track)
             else:
                 new_tracks.append(self._make_track(detection, frame))
@@ -223,7 +225,11 @@ class InterframeTracker:
     def current(self) -> list[Detection]:
         out: list[Detection] = []
         for track in self.tracks:
-            if track.misses > 0:
+            # Emit a box even when the last reanchor missed by a little; the
+            # track is still alive (misses <= max_misses). Dropping it the
+            # moment it hiccuped made combat see 0 mobs despite 7+ live
+            # tracks, which starved the whole fight loop.
+            if track.misses > self.max_misses:
                 continue
             detection = track.prediction()
             if detection.width < self.min_box_px or detection.height < self.min_box_px:
@@ -232,4 +238,22 @@ class InterframeTracker:
         return out
 
     def stats_dict(self) -> dict:
-        return {"tracks": len(self.tracks), "updates": self.updates, "matches": self.matches}
+        detail = []
+        for t in self.tracks[:6]:
+            detail.append(
+                {
+                    "cls": t.cls_name,
+                    "misses": t.misses,
+                    "w": round(t.box[2] - t.box[0], 1),
+                    "h": round(t.box[3] - t.box[1], 1),
+                    "score": round(t.score, 2),
+                }
+            )
+        return {
+            "tracks": len(self.tracks),
+            "updates": self.updates,
+            "matches": self.matches,
+            "min_box_px": self.min_box_px,
+            "max_misses": self.max_misses,
+            "detail": detail,
+        }

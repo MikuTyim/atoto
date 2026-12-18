@@ -1,0 +1,552 @@
+{
+ "schema": "cn-map-library-v2",
+ "mapId": 200000203,
+ "mapName": "天空之城护肤中心",
+ "streetName": "神秘岛",
+ "source": {
+  "bundle": "json_573635e18aaf09bb1af0a8f165b71c75.bundle",
+  "containerPath": "Assets/WzAssets/Json/Map/Map/Map2/200000203.wzjson",
+  "format": "MapleStory Classic WZJS v5"
+ },
+ "mapInfo": {
+  "VRBottom": 300,
+  "VRLeft": -400,
+  "VRRight": 400,
+  "VRTop": -300,
+  "bgm": "Bgm04/Shinin'Harbor",
+  "cloud": 0,
+  "fieldLimit": 0,
+  "forcedReturn": 999999999,
+  "hideMinimap": 0,
+  "mapMark": "Orbis",
+  "mobRate": 1,
+  "returnMap": 200000000,
+  "town": 1,
+  "version": 10,
+  "mapName": "天空之城护肤中心",
+  "streetName": "神秘岛"
+ },
+ "backgroundMusic": "Bgm04/Shinin'Harbor",
+ "returnMap": 200000000,
+ "forcedReturn": 999999999,
+ "mobRate": 1,
+ "isTown": true,
+ "mapMark": "Orbis",
+ "miniMap": {
+  "centerX": 0,
+  "centerY": 0,
+  "width": 0,
+  "height": 0,
+  "magnification": 0,
+  "canvasFile": "",
+  "canvasWidth": 0,
+  "canvasHeight": 0,
+  "canvasSource": "none"
+ },
+ "vrBounds": [
+  -400,
+  -300,
+  400,
+  300
+ ],
+ "footholds": {
+  "1": {
+   "id": 1,
+   "layerId": 0,
+   "groupId": 2,
+   "x1": -390,
+   "y1": -297,
+   "x2": -390,
+   "y2": -9,
+   "next": 2,
+   "prev": 0
+  },
+  "2": {
+   "id": 2,
+   "layerId": 0,
+   "groupId": 2,
+   "x1": -390,
+   "y1": -9,
+   "x2": 390,
+   "y2": -9,
+   "next": 3,
+   "prev": 1
+  },
+  "3": {
+   "id": 3,
+   "layerId": 0,
+   "groupId": 2,
+   "x1": 390,
+   "y1": -9,
+   "x2": 390,
+   "y2": -297,
+   "next": 0,
+   "prev": 2
+  },
+  "4": {
+   "id": 4,
+   "layerId": 0,
+   "groupId": 2,
+   "x1": -70,
+   "y1": 156,
+   "x2": 45,
+   "y2": 156,
+   "next": 0,
+   "prev": 0
+  },
+  "5": {
+   "id": 5,
+   "layerId": 0,
+   "groupId": 2,
+   "x1": -12,
+   "y1": -130,
+   "x2": 60,
+   "y2": -135,
+   "next": 6,
+   "prev": 0
+  },
+  "6": {
+   "id": 6,
+   "layerId": 0,
+   "groupId": 2,
+   "x1": 60,
+   "y1": -135,
+   "x2": 85,
+   "y2": -132,
+   "next": 0,
+   "prev": 5
+  },
+  "7": {
+   "id": 7,
+   "layerId": 0,
+   "groupId": 2,
+   "x1": -225,
+   "y1": -156,
+   "x2": -199,
+   "y2": -159,
+   "next": 8,
+   "prev": 0
+  },
+  "8": {
+   "id": 8,
+   "layerId": 0,
+   "groupId": 2,
+   "x1": -199,
+   "y1": -159,
+   "x2": -129,
+   "y2": -155,
+   "next": 0,
+   "prev": 7
+  },
+  "9": {
+   "id": 9,
+   "layerId": 0,
+   "groupId": 2,
+   "x1": 151,
+   "y1": -49,
+   "x2": 277,
+   "y2": -53,
+   "next": 10,
+   "prev": 0
+  },
+  "10": {
+   "id": 10,
+   "layerId": 0,
+   "groupId": 2,
+   "x1": 277,
+   "y1": -53,
+   "x2": 298,
+   "y2": -53,
+   "next": 0,
+   "prev": 9
+  },
+  "11": {
+   "id": 11,
+   "layerId": 0,
+   "groupId": 2,
+   "x1": 40,
+   "y1": -61,
+   "x2": 68,
+   "y2": -60,
+   "next": 12,
+   "prev": 0
+  },
+  "12": {
+   "id": 12,
+   "layerId": 0,
+   "groupId": 2,
+   "x1": 68,
+   "y1": -60,
+   "x2": 90,
+   "y2": -61,
+   "next": 13,
+   "prev": 11
+  },
+  "13": {
+   "id": 13,
+   "layerId": 0,
+   "groupId": 2,
+   "x1": 90,
+   "y1": -61,
+   "x2": 96,
+   "y2": -63,
+   "next": 14,
+   "prev": 12
+  },
+  "14": {
+   "id": 14,
+   "layerId": 0,
+   "groupId": 2,
+   "x1": 96,
+   "y1": -63,
+   "x2": 102,
+   "y2": -64,
+   "next": 15,
+   "prev": 13
+  },
+  "15": {
+   "id": 15,
+   "layerId": 0,
+   "groupId": 2,
+   "x1": 102,
+   "y1": -64,
+   "x2": 106,
+   "y2": -64,
+   "next": 0,
+   "prev": 14
+  },
+  "16": {
+   "id": 16,
+   "layerId": 0,
+   "groupId": 2,
+   "x1": -302,
+   "y1": -117,
+   "x2": -291,
+   "y2": -116,
+   "next": 17,
+   "prev": 0
+  },
+  "17": {
+   "id": 17,
+   "layerId": 0,
+   "groupId": 2,
+   "x1": -291,
+   "y1": -116,
+   "x2": -276,
+   "y2": -114,
+   "next": 18,
+   "prev": 16
+  },
+  "18": {
+   "id": 18,
+   "layerId": 0,
+   "groupId": 2,
+   "x1": -276,
+   "y1": -114,
+   "x2": -269,
+   "y2": -113,
+   "next": 19,
+   "prev": 17
+  },
+  "19": {
+   "id": 19,
+   "layerId": 0,
+   "groupId": 2,
+   "x1": -269,
+   "y1": -113,
+   "x2": -266,
+   "y2": -111,
+   "next": 20,
+   "prev": 18
+  },
+  "20": {
+   "id": 20,
+   "layerId": 0,
+   "groupId": 2,
+   "x1": -266,
+   "y1": -111,
+   "x2": -263,
+   "y2": -105,
+   "next": 21,
+   "prev": 19
+  },
+  "21": {
+   "id": 21,
+   "layerId": 0,
+   "groupId": 2,
+   "x1": -263,
+   "y1": -105,
+   "x2": -261,
+   "y2": -93,
+   "next": 22,
+   "prev": 20
+  },
+  "22": {
+   "id": 22,
+   "layerId": 0,
+   "groupId": 2,
+   "x1": -261,
+   "y1": -93,
+   "x2": -258,
+   "y2": -78,
+   "next": 23,
+   "prev": 21
+  },
+  "23": {
+   "id": 23,
+   "layerId": 0,
+   "groupId": 2,
+   "x1": -258,
+   "y1": -78,
+   "x2": -250,
+   "y2": -64,
+   "next": 24,
+   "prev": 22
+  },
+  "24": {
+   "id": 24,
+   "layerId": 0,
+   "groupId": 2,
+   "x1": -250,
+   "y1": -64,
+   "x2": -240,
+   "y2": -55,
+   "next": 25,
+   "prev": 23
+  },
+  "25": {
+   "id": 25,
+   "layerId": 0,
+   "groupId": 2,
+   "x1": -240,
+   "y1": -55,
+   "x2": -226,
+   "y2": -51,
+   "next": 26,
+   "prev": 24
+  },
+  "26": {
+   "id": 26,
+   "layerId": 0,
+   "groupId": 2,
+   "x1": -226,
+   "y1": -51,
+   "x2": -219,
+   "y2": -51,
+   "next": 27,
+   "prev": 25
+  },
+  "27": {
+   "id": 27,
+   "layerId": 0,
+   "groupId": 2,
+   "x1": -219,
+   "y1": -51,
+   "x2": -209,
+   "y2": -53,
+   "next": 28,
+   "prev": 26
+  },
+  "28": {
+   "id": 28,
+   "layerId": 0,
+   "groupId": 2,
+   "x1": -209,
+   "y1": -53,
+   "x2": -202,
+   "y2": -59,
+   "next": 29,
+   "prev": 27
+  },
+  "29": {
+   "id": 29,
+   "layerId": 0,
+   "groupId": 2,
+   "x1": -202,
+   "y1": -59,
+   "x2": -196,
+   "y2": -63,
+   "next": 30,
+   "prev": 28
+  },
+  "30": {
+   "id": 30,
+   "layerId": 0,
+   "groupId": 2,
+   "x1": -196,
+   "y1": -63,
+   "x2": -190,
+   "y2": -64,
+   "next": 31,
+   "prev": 29
+  },
+  "31": {
+   "id": 31,
+   "layerId": 0,
+   "groupId": 2,
+   "x1": -190,
+   "y1": -64,
+   "x2": -183,
+   "y2": -64,
+   "next": 32,
+   "prev": 30
+  },
+  "32": {
+   "id": 32,
+   "layerId": 0,
+   "groupId": 2,
+   "x1": -183,
+   "y1": -64,
+   "x2": -174,
+   "y2": -62,
+   "next": 33,
+   "prev": 31
+  },
+  "33": {
+   "id": 33,
+   "layerId": 0,
+   "groupId": 2,
+   "x1": -174,
+   "y1": -62,
+   "x2": -169,
+   "y2": -62,
+   "next": 34,
+   "prev": 32
+  },
+  "34": {
+   "id": 34,
+   "layerId": 0,
+   "groupId": 2,
+   "x1": -169,
+   "y1": -62,
+   "x2": -138,
+   "y2": -62,
+   "next": 0,
+   "prev": 33
+  },
+  "35": {
+   "id": 35,
+   "layerId": 2,
+   "groupId": 1,
+   "x1": -346,
+   "y1": -6,
+   "x2": -346,
+   "y2": 194,
+   "next": 36,
+   "prev": 0
+  },
+  "36": {
+   "id": 36,
+   "layerId": 2,
+   "groupId": 1,
+   "x1": -346,
+   "y1": 194,
+   "x2": 325,
+   "y2": 194,
+   "next": 37,
+   "prev": 35
+  },
+  "37": {
+   "id": 37,
+   "layerId": 2,
+   "groupId": 1,
+   "x1": 325,
+   "y1": 194,
+   "x2": 325,
+   "y2": -6,
+   "next": 0,
+   "prev": 36
+  }
+ },
+ "ladderRopes": [
+  {
+   "id": 1,
+   "x": -190,
+   "y1": -7,
+   "y2": 189,
+   "isLadder": true,
+   "page": 3,
+   "uf": 1,
+   "style": "ladder_3",
+   "templateId": "ladder_3",
+   "_raw": {
+    "l": 1,
+    "page": 3,
+    "uf": 1,
+    "x": -190,
+    "y1": -7,
+    "y2": 189
+   }
+  }
+ ],
+ "ladderStyles": [
+  "ladder_3"
+ ],
+ "portals": [
+  {
+   "index": 0,
+   "portalName": "sp",
+   "toName": "",
+   "type": 0,
+   "toMap": 999999999,
+   "x": -15,
+   "y": 47,
+   "_raw": {
+    "pn": "sp",
+    "pt": 0,
+    "tm": 999999999,
+    "tn": "",
+    "x": -15,
+    "y": 47
+   }
+  },
+  {
+   "index": 1,
+   "portalName": "out00",
+   "toName": "in02",
+   "type": 1,
+   "toMap": 200000200,
+   "x": -12,
+   "y": 155,
+   "_raw": {
+    "pn": "out00",
+    "pt": 1,
+    "tm": 200000200,
+    "tn": "in02",
+    "x": -12,
+    "y": 155
+   }
+  }
+ ],
+ "mobs": [],
+ "npcs": [
+  {
+   "index": 0,
+   "id": 2012008,
+   "x": 132,
+   "y": -8,
+   "footholdId": 36,
+   "walkAreaX1": 82,
+   "walkAreaX2": 182,
+   "hidden": false,
+   "flip": false,
+   "mobTime": 0,
+   "_raw": {
+    "cy": 194,
+    "f": 0,
+    "fh": 36,
+    "id": "2012008",
+    "mobTime": 0,
+    "rx0": 82,
+    "rx1": 182,
+    "type": "n",
+    "x": 132,
+    "y": -8
+   }
+  }
+ ],
+ "otherLife": [],
+ "reactors": [],
+ "geometryReady": true,
+ "standableFootholds": 33
+}
