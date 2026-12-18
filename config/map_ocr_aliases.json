@@ -1,0 +1,36 @@
+{
+  "comment": "Street/map OCR correction aliases. Keys are canonical map ids; aliases are raw OCR variants accepted for that map.",
+  "roman_tokens": {
+    "I": "1",
+    "II": "2",
+    "III": "3",
+    "IV": "4",
+    "V": "5",
+    "VI": "6",
+    "VII": "7",
+    "VIII": "8",
+    "IX": "9",
+    "X": "10",
+    "l": "1",
+    "|": "1"
+  },
+  "suffix_aliases": {
+    "一": "1",
+    "二": "2",
+    "三": "3",
+    "四": "4",
+    "五": "5"
+  },
+  "maps": {
+    "100000000": {
+      "name": "月下松林",
+      "street": "明珠港",
+      "aliases": ["月下松林", "月下松林 1", "月下松林 I", "月下松林I"]
+    },
+    "100000001": {
+      "name": "月下松林深处",
+      "street": "明珠港",
+      "aliases": ["月下松林深处", "月下松林深处 2", "月下松林深处 II"]
+    }
+  }
+}

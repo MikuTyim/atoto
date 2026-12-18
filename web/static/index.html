@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>atoto · KVM 视觉机器人控制台</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="dot" id="status-dot"></span>
+      <strong>atoto</strong>
+      <span class="muted">双机 KVM · 纯视觉自动化</span>
+    </div>
+    <nav class="tabs">
+      <button class="tab active" data-tab="overview">总览</button>
+      <button class="tab" data-tab="topology">平台拓扑</button>
+      <button class="tab" data-tab="vision">视觉与按键</button>
+    </nav>
+    <div class="meta">
+      <span id="map-name" class="chip">未绑定地图</span>
+      <span id="fps-chip" class="chip">capture 0.0 FPS</span>
+    </div>
+  </header>
+
+  <main>
+    <section id="tab-overview" class="panel active">
+      <div class="grid">
+        <div class="card live">
+          <div class="card-head">
+            <h2>实时画面</h2>
+            <span class="muted" id="frame-meta">等待帧…</span>
+          </div>
+          <div class="frame-wrap">
+            <img id="live-frame" alt="live frame" />
+            <div class="frame-empty" id="frame-empty">等待共享内存帧…</div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head"><h2>运行指标</h2></div>
+          <div class="metrics" id="metrics"></div>
+          <div class="bars">
+            <div class="bar"><label>HP</label><div class="track"><i id="bar-hp"></i></div><span id="val-hp">-</span></div>
+            <div class="bar"><label>MP</label><div class="track"><i id="bar-mp"></i></div><span id="val-mp">-</span></div>
+            <div class="bar"><label>EXP</label><div class="track"><i id="bar-exp"></i></div><span id="val-exp">-</span></div>
+          </div>
+          <div class="rate" id="exp-rate">EXP/h —</div>
+        </div>
+
+        <div class="card">
+          <div class="card-head"><h2>运行控制</h2></div>
+          <div class="controls">
+            <button id="btn-combat" class="primary">切换挂机</button>
+            <button id="btn-release">全部松开</button>
+            <button id="btn-stop-nav">停止导航</button>
+          </div>
+          <label class="row">技能模式
+            <select id="select-mode">
+              <option value="coexist">共存</option>
+              <option value="single_only">仅单体</option>
+              <option value="aoe_only">仅群攻</option>
+            </select>
+          </label>
+          <label class="row">巡逻平台
+            <input id="input-patrol" type="text" placeholder="如 0,1,2（留空=全部刷怪平台）" />
+          </label>
+          <label class="row">循环轮数
+            <input id="input-sweeps" type="number" min="0" value="0" />
+          </label>
+          <button id="btn-patrol" class="ghost">应用巡逻</button>
+          <div class="hint" id="combat-hint">—</div>
+        </div>
+
+        <div class="card logs">
+          <div class="card-head"><h2>日志</h2><span class="muted">最新 200 条</span></div>
+          <pre id="log-list"></pre>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab-topology" class="panel">
+      <div class="card wide">
+        <div class="card-head">
+          <h2>平台拓扑</h2>
+          <span class="muted">滚轮缩放 · 拖拽平移</span>
+        </div>
+        <div class="topo-wrap">
+          <svg id="topo" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid meet"></svg>
+          <div class="topo-side">
+            <img id="minimap-frame" alt="minimap" />
+            <div class="mini" id="topo-player">YOU —</div>
+            <div class="mini" id="topo-state">state —</div>
+            <div class="mini" id="topo-route">route —</div>
+            <div class="mini" id="topo-sweep">sweep —</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab-vision" class="panel">
+      <div class="grid">
+        <div class="card">
+          <div class="card-head"><h2>视觉参数</h2></div>
+          <label class="row">置信度
+            <input id="input-conf" type="range" min="0.1" max="0.9" step="0.05" value="0.4" />
+            <span id="val-conf">0.40</span>
+          </label>
+          <label class="row">关键帧步长
+            <input id="input-stride" type="number" min="1" max="12" value="3" />
+          </label>
+          <label class="row">目标 FPS
+            <input id="input-target-fps" type="number" min="5" max="60" value="30" />
+          </label>
+          <label class="row checkbox">
+            <input id="input-labels" type="checkbox" checked /> 显示检测标签
+          </label>
+          <button id="btn-vision" class="ghost">应用视觉参数</button>
+          <div class="hint" id="vision-hint">—</div>
+        </div>
+
+        <div class="card">
+          <div class="card-head"><h2>物理与传送</h2></div>
+          <label class="row">移动速度 %
+            <input id="input-speed" type="number" min="50" max="200" value="100" />
+          </label>
+          <label class="row">传送距离 px
+            <input id="input-tp" type="number" min="0" max="500" value="150" />
+          </label>
+          <button id="btn-physics" class="ghost">应用物理参数</button>
+          <div class="hint" id="physics-hint">—</div>
+        </div>
+
+        <div class="card">
+          <div class="card-head"><h2>技能编辑器</h2></div>
+          <div class="skill-form">
+            <input id="skill-name" type="text" placeholder="技能名" value="basic" />
+            <input id="skill-key" type="text" placeholder="按键" value="attack" />
+            <input id="skill-reach" type="number" placeholder="reach_x" value="95" />
+            <input id="skill-behind" type="number" placeholder="behind_x" value="20" />
+            <input id="skill-lock" type="number" placeholder="cast_lock_ms" value="180" />
+            <label class="checkbox"><input id="skill-aoe" type="checkbox" /> 群攻</label>
+          </div>
+          <svg id="skill-preview" viewBox="-200 -100 400 200"></svg>
+          <button id="btn-skill" class="ghost">保存技能</button>
+          <div class="hint" id="skill-hint">—</div>
+        </div>
+
+        <div class="card">
+          <div class="card-head"><h2>按键测试</h2></div>
+          <label class="row">逻辑键
+            <input id="input-key" type="text" value="jump" />
+          </label>
+          <label class="row">按住时长 ms
+            <input id="input-key-ms" type="number" min="10" max="2000" value="60" />
+          </label>
+          <button id="btn-key" class="ghost">发送</button>
+          <div class="hint" id="key-hint">—</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="override-card" class="override hidden">
+    <div class="override-inner">
+      <h2>小游戏高优接管中</h2>
+      <p id="override-game">game —</p>
+      <p id="override-phase">phase —</p>
+      <p id="override-since">started —</p>
+      <p class="muted">画面采集与编码已暂停，接管结束后自动恢复。</p>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
