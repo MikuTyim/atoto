@@ -1,0 +1,182 @@
+{
+  "profile": "default",
+  "shm": {
+    "name": "LocalKVM_Frame_v1",
+    "slots": 2,
+    "attach_timeout_sec": 5.0,
+    "poll_interval_sec": 0.002,
+    "stall_timeout_sec": 0.75,
+    "target_fps": 60
+  },
+  "hid": {
+    "host": "127.0.0.1",
+    "port": 24900,
+    "token": "",
+    "connect_timeout_sec": 1.5,
+    "reconnect_backoff_sec": 0.5,
+    "max_line_bytes": 65536,
+    "human_priority": true,
+    "keymap": {
+      "left": "left",
+      "right": "right",
+      "up": "up",
+      "down": "down",
+      "jump": "alt",
+      "teleport": "x",
+      "attack": "ctrl",
+      "skill_1": "a",
+      "skill_2": "s",
+      "pickup": "z",
+      "hp_pot": "1",
+      "mp_pot": "2"
+    }
+  },
+  "map_data": {
+    "dir": "data/maps",
+    "active_map_id": "",
+    "ocr_aliases": "config/map_ocr_aliases.json",
+    "title_roi": {
+      "nx": 0.0,
+      "ny": 0.02,
+      "nw": 0.42,
+      "nh": 0.06
+    },
+    "title_min_bright_ratio": 0.02,
+    "ocr_backend": "auto",
+    "ocr_max_hz": 2.0
+  },
+  "minimap": {
+    "roi": {
+      "nx": 0.0,
+      "ny": 0.0,
+      "nw": 0.0,
+      "nh": 0.0
+    },
+    "auto_detect": true,
+    "template_threshold": 0.72,
+    "scroll_jump_px": 6,
+    "scroll_consensus_frames": 3,
+    "dot_min_area": 6,
+    "dot_max_area": 120,
+    "border_chrome_penalty": 0.35,
+    "target_fps": 60
+  },
+  "vision": {
+    "enabled": true,
+    "backend": "auto",
+    "model_path": "",
+    "input_width": 640,
+    "input_height": 640,
+    "conf": 0.4,
+    "iou": 0.45,
+    "target_fps": 30,
+    "keyframe_stride": 3,
+    "classes": [
+      "mob",
+      "mob_dying",
+      "drop",
+      "player_left",
+      "player_center",
+      "player_right"
+    ],
+    "exclude_minimap": true,
+    "exclude_hud": true,
+    "show_box_labels": true,
+    "facing": {
+      "mode": "hybrid",
+      "hysteresis_frames": 3,
+      "min_conf": 0.55
+    }
+  },
+  "navigation": {
+    "physics_profile": "config/physics_profile.json",
+    "enable_teleport": true,
+    "enable_portals": true,
+    "micro_tap_px": 3,
+    "narrow_ledge_px": 40,
+    "arrive_tolerance_px": 6,
+    "replan_cooldown_sec": 0.4,
+    "settle_rest_sec": 0.08,
+    "world": {
+      "enable_intra_map_portals": true,
+      "portal_arrival_ocr_delay_sec": 0.3
+    }
+  },
+  "combat": {
+    "enabled": true,
+    "mode": "coexist",
+    "patrol_platforms": [],
+    "sweeps": 0,
+    "hold_attack_empty_grace_ms": 100,
+    "cast_lock_ms": 180,
+    "post_teleport_settle_sec": 0.39,
+    "chase_lock_ttl_sec": 0.8,
+    "chase_budget_sec": 1.6,
+    "chase_abort_cooldown_sec": 1.2,
+    "attack_range_px": 110,
+    "skills": [
+      {
+        "name": "basic",
+        "key": "attack",
+        "aoe": false,
+        "reach_x": 95,
+        "behind_x": 20,
+        "reach_y_up": 60,
+        "reach_y_down": 40,
+        "cast_lock_ms": 180
+      },
+      {
+        "name": "aoe_1",
+        "key": "skill_1",
+        "aoe": true,
+        "reach_x": 150,
+        "behind_x": 40,
+        "reach_y_up": 80,
+        "reach_y_down": 60,
+        "cast_lock_ms": 420
+      }
+    ]
+  },
+  "status_bar": {
+    "enabled": true,
+    "roi": {
+      "nx": 0.0,
+      "ny": 0.93,
+      "nw": 1.0,
+      "nh": 0.07
+    },
+    "auto_detect": true,
+    "bar_max_px": {
+      "hp": 0,
+      "mp": 0,
+      "exp": 0
+    },
+    "read_hz": 10,
+    "ocr_interval_sec": 10.0,
+    "exp_window_sec": 600
+  },
+  "override_server": {
+    "enabled": true,
+    "host": "127.0.0.1",
+    "port": 24910,
+    "ttl_ms_default": 2000,
+    "ttl_ms_min": 500,
+    "ttl_ms_max": 30000,
+    "max_line_bytes": 65536,
+    "watchdog_interval_sec": 0.03
+  },
+  "web": {
+    "enabled": true,
+    "host": "127.0.0.1",
+    "port": 8080,
+    "frame_lease_ttl_sec": 2.5,
+    "frame_jpeg_quality": 70,
+    "frame_max_fps": 12,
+    "topology_live_hz": 20,
+    "log_ring_size": 400
+  },
+  "logging": {
+    "level": "INFO",
+    "file": ""
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "map_id": "100000001",
+  "name": "示例地图 · 深处",
+  "street": "示例街道",
+  "dimensions": {
+    "width": 2000,
+    "height": 900
+  },
+  "platforms": [
+    {
+      "id": 0,
+      "x1": 80,
+      "y1": 720,
+      "x2": 700,
+      "y2": 720
+    },
+    {
+      "id": 1,
+      "x1": 760,
+      "y1": 720,
+      "x2": 1300,
+      "y2": 720
+    },
+    {
+      "id": 2,
+      "x1": 500,
+      "y1": 560,
+      "x2": 900,
+      "y2": 560
+    }
+  ],
+  "ladderRopes": [
+    {
+      "id": 0,
+      "x": 640,
+      "y1": 560,
+      "y2": 720,
+      "kind": "ladder"
+    }
+  ],
+  "portals": [
+    {
+      "name": "in00",
+      "type": 0,
+      "x": 120,
+      "y": 720
+    },
+    {
+      "name": "out00",
+      "type": 2,
+      "x": 1260,
+      "y": 720,
+      "target_map": "100000000",
+      "target_portal": "out00"
+    }
+  ],
+  "mobs": [
+    {
+      "id": 1210105,
+      "name": "示例蝙蝠",
+      "x": 700,
+      "y": 720,
+      "count": 3
+    }
+  ],
+  "miniMap": {
+    "width": 160,
+    "height": 72,
+    "centerX": 6.289,
+    "centerY": 0.0,
+    "magnification": 3.6529,
+    "canvas": "canvas/100000001.png"
+  }
+}
